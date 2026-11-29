@@ -163,7 +163,7 @@ differs, and so do the folder names of Minecraft's own data when a pack adds the
 
 | Minecraft | Loader | `pack.mcmeta` | Vanilla tag folder | Example packs tested |
 |---|---|---|---|---|
-| 1.20.1 | Forge | `"pack_format": 15` | `tags/blocks` | No |
+| 1.20.1 | Forge | `"pack_format": 15` | `tags/blocks` | Yes |
 | 1.21.1 | NeoForge | `"pack_format": 48` | `tags/block` | Yes |
 | 26.1.2 | NeoForge | `"min_format": [84, 0]`, `"max_format": [101, 1]` | `tags/block` | Yes |
 | 26.2 | NeoForge | `"min_format": [88, 0]`, `"max_format": [107, 1]` | `tags/block` | Yes |
@@ -174,13 +174,13 @@ Species and cross ids carry no version.
 
 ## Example packs
 
-Both packs add Gloamwood and need Slowlight 0.9.5. They load on Minecraft 1.21.1, 26.1.2 and 26.2 with Complicated
+Both packs add Gloamwood and need Slowlight 0.9.5. They load on Minecraft 1.20.1, 1.21.1, 26.1.2 and 26.2 with Complicated
 Trees and Complicated Bees installed, and the species and cross appear in the commands above. Without Slowlight they
 are skipped. Pick the zip that matches the Minecraft version.
 
-| Pack | What it shows | 1.21.1 | 26.1.2 | 26.2 |
-|---|---|---|---|---|
-| Gloamwood, native sapling | The steps on this page: one species and one cross. | [zip](files/gloamwood-native-1.21.1.zip) | [zip](files/gloamwood-native-26.1.2.zip) | [zip](files/gloamwood-native-26.2.zip) |
-| Gloamwood, feature | The same tree built from a world generation feature. | [zip](files/gloamwood-feature-1.21.1.zip) | [zip](files/gloamwood-feature-26.1.2.zip) | [zip](files/gloamwood-feature-26.2.zip) |
+| Pack | What it shows | 1.20.1 | 1.21.1 | 26.1.2 | 26.2 |
+|---|---|---|---|---|---|
+| Gloamwood, native sapling | The steps on this page: one species and one cross. | [zip](files/gloamwood-native-1.20.1.zip) | [zip](files/gloamwood-native-1.21.1.zip) | [zip](files/gloamwood-native-26.1.2.zip) | [zip](files/gloamwood-native-26.2.zip) |
+| Gloamwood, feature | The same tree built from a world generation feature. | [zip](files/gloamwood-feature-1.20.1.zip) | [zip](files/gloamwood-feature-1.21.1.zip) | [zip](files/gloamwood-feature-26.1.2.zip) | [zip](files/gloamwood-feature-26.2.zip) |
 
 To adapt a pack, change `requires_mods`, the namespace, the sapling id and the leaf and log ids.
