@@ -56,8 +56,11 @@ The 26.x builds use [Complicated Bees Unofficial](../complicatedbees/index.md). 
 
 ## For pack makers
 
-Species, crosses, alleles and species tags are datapack files under
+Species, crosses, alleles and species groups are datapack files under
 `data/<namespace>/complicated_trees/species`, `breeding`, `alleles` and `species_tags`. Run `/reload` after changing
 them. Ids are `complicated_trees:<name>`.
+
+[Adding trees with a datapack](complicated-trees-packs.md) shows how to add a tree from another mod, step by step, with
+two example packs to download.
 
 **Licence:** All Rights Reserved in the released 0.1.0 jars.
