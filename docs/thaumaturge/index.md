@@ -25,4 +25,6 @@ Thaumaturge brings Thaumcraft-style magic to 26.x. These addons build on it. Eac
 | [Thaumic Augmentation](thaumicaugmentation.md) | Wards, impetus machines, rift studies, the Emptiness dimension, the Eldritch Spire and flight and weapon gear. |
 | [Thaumic Boots](thaumicboots.md) | 26 pairs of boots for speed, jumping, stepping and fall control, each with its own power. |
 | [Thaumic Exploration](thaumicexploration.md) | Wand cores and caps, rings, binding seals, urns and soul machines. |
+| [Thaumaturgic Aromara](aromara.md) | Press plants into scents, burn them as vapors and melt flesh into imbuing oils. |
+| [Tainted Thaumaturgy](taintedmagic.md) | Shadowmetal, the warpwood tree, fortress armor, katanas and spell effects. |
 | [Thaumic Wonders](thaumicwonders.md) | Alchemy tools, strange devices, the Primordial Accelerator and gear such as the Primal Destroyer and Flying Carpet. |
