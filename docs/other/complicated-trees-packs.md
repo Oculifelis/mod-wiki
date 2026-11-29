@@ -155,14 +155,32 @@ leave out the `#`. Later builds add more types.
 Existing stock keeps its species when a pack is removed and works again when the pack is put back with the same ids.
 Do not rename ids in a pack that players already use.
 
+## Differences between versions
+
+Complicated Trees reads the same files on every version. The folders `species`, `breeding`, `alleles` and `species_tags`
+under `data/<namespace>/complicated_trees/`, the JSON fields and the commands do not change. Only the pack metadata
+differs, and so do the folder names of Minecraft's own data when a pack adds them.
+
+| Minecraft | Loader | `pack.mcmeta` | Vanilla tag folder | Example packs tested |
+|---|---|---|---|---|
+| 1.20.1 | Forge | `"pack_format": 15` | `tags/blocks` | No |
+| 1.21.1 | NeoForge | `"pack_format": 48` | `tags/block` | Yes |
+| 26.1.2 | NeoForge | `"min_format": [84, 0]`, `"max_format": [101, 1]` | `tags/block` | Yes |
+| 26.2 | NeoForge | `"min_format": [88, 0]`, `"max_format": [107, 1]` | `tags/block` | Yes |
+
+A block tag used as a selector, such as `#slowlight:gloamwood_logs`, comes from the other mod's own data, so the tag
+must exist on that Minecraft version. The block ids used by the examples are the same on all four versions of Slowlight.
+Species and cross ids carry no version.
+
 ## Example packs
 
-Both packs add Gloamwood and need Slowlight. They load on Minecraft 26.2 with Complicated Trees and Complicated Bees
-Unofficial installed, and the species and cross appear in the commands above. Without Slowlight they are skipped.
+Both packs add Gloamwood and need Slowlight 0.9.5. They load on Minecraft 1.21.1, 26.1.2 and 26.2 with Complicated
+Trees and Complicated Bees installed, and the species and cross appear in the commands above. Without Slowlight they
+are skipped. Pick the zip that matches the Minecraft version.
 
-| Pack | What it shows | Download |
-|---|---|---|
-| Gloamwood, native sapling | The steps on this page: one species and one cross. | [gloamwood-native-26.2.zip](files/gloamwood-native-26.2.zip) |
-| Gloamwood, feature | The same tree built from a world generation feature. | [gloamwood-feature-26.2.zip](files/gloamwood-feature-26.2.zip) |
+| Pack | What it shows | 1.21.1 | 26.1.2 | 26.2 |
+|---|---|---|---|---|
+| Gloamwood, native sapling | The steps on this page: one species and one cross. | [zip](files/gloamwood-native-1.21.1.zip) | [zip](files/gloamwood-native-26.1.2.zip) | [zip](files/gloamwood-native-26.2.zip) |
+| Gloamwood, feature | The same tree built from a world generation feature. | [zip](files/gloamwood-feature-1.21.1.zip) | [zip](files/gloamwood-feature-26.1.2.zip) | [zip](files/gloamwood-feature-26.2.zip) |
 
 To adapt a pack, change `requires_mods`, the namespace, the sapling id and the leaf and log ids.
