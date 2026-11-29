@@ -139,7 +139,9 @@ nav:
           - complicatedbees/index.md
           - Items and machines: complicatedbees/items.md
       - Genetic Industry Unofficial: ports/genetic-industry/index.md
-      - Complicated Trees: other/complicated-trees.md
+      - Complicated Trees:
+          - other/complicated-trees.md
+          - Adding trees with a datapack: other/complicated-trees-packs.md
   - Ports:
       - ports/index.md
       - Blazing Bamboo (Unofficial): blazingbamboo/index.md
