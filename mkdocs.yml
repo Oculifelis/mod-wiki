@@ -132,6 +132,8 @@ nav:
       - Thaumic Boots: thaumaturge/thaumicboots.md
       - Thaumic Exploration: thaumaturge/thaumicexploration.md
       - Thaumic Wonders: thaumaturge/thaumicwonders.md
+      - Thaumaturgic Aromara: thaumaturge/aromara.md
+      - Tainted Thaumaturgy: thaumaturge/taintedmagic.md
       - Fieldframe Arcana: fieldframe-arcana/index.md
   - Complicated Bees:
       - bees/index.md
@@ -139,6 +141,7 @@ nav:
           - complicatedbees/index.md
           - Items and machines: complicatedbees/items.md
       - Genetic Industry Unofficial: ports/genetic-industry/index.md
+      - Complicated Career Bees: bees/complicated-career-bees.md
       - Complicated Trees:
           - other/complicated-trees.md
           - Adding trees with a datapack: other/complicated-trees-packs.md
@@ -146,6 +149,11 @@ nav:
       - ports/index.md
       - Blazing Bamboo (Unofficial): blazingbamboo/index.md
       - Boss Checklist (Unofficial): ports/boss-checklist.md
+      - Wondrous Wilds (Unofficial): ports/wondrous-wilds.md
+      - Arcane Archives Unsealed: ports/arcane-archives.md
+      - Spartan Weaponry (Unofficial): ports/spartan-weaponry.md
+      - Colorfly (Unofficial): ports/colorfly.md
+      - Goetia (Unofficial Port): ports/goetia.md
       - Nether Agriculture (Unofficial):
           - netheragriculture/index.md
           - Items: netheragriculture/items.md
