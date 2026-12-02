@@ -17,11 +17,10 @@ Thaumaturge brings Thaumcraft-style magic to 26.x. These addons build on it. Eac
 | [Thaumaturgic Brewing](brewing.md) | Make potions in the crucible from essentia, then strengthen or extend them, or turn them into splash and lingering potions. |
 | [Thaumaturgic Infusion](infusion.md) | The infusion altar gives an ordinary block an aspect effect, and the block keeps it wherever it is placed. |
 | [Forsaken Magic](forsakenmagic.md) | Vice aspects and shards, dark enchantments, the Wrath Cage and morphic tools. |
-| [Thaumaturgic Concilium](concilium.md) | 13 spell effects, crimson cultists, flux rifts and flesh alchemy. |
+| [Thaumaturgic Concilium](concilium.md) | 13 spell effects, crimson cultists and their gear, flux rifts and flesh alchemy. |
 | [Arcane Accretions](arcaneaccretions.md) | Nine aspects, three new metals, big jars and void tools. |
 | [Electro Magic Contraptions](electromagiccontraptions.md) | Electric tools and armour, essentia generators and solar panels on Forge Energy. |
 | [Arcane Locomotion](arcanelocomotion.md) | Magic crowbars, an essentia-fired steam locomotive, essentia freight carts and eldritch rails for Railcraft Reborn. |
-| [Sanguine Revelations](crimsonrevelations.md) | Crimson cult gear, archers, new spell parts and enchantments, and a Thaumaturge villager's tower. |
 | [Thaumic Augmentation](thaumicaugmentation.md) | Wards, impetus machines, rift studies, the Emptiness dimension, the Eldritch Spire and flight and weapon gear. |
 | [Thaumic Boots](thaumicboots.md) | 26 pairs of boots for speed, jumping, stepping and fall control, each with its own power. |
 | [Thaumic Exploration](thaumicexploration.md) | Wand cores and caps, rings, binding seals, urns and soul machines. |
