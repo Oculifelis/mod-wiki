@@ -34,7 +34,7 @@ Version 0.13.0 adds fourteen spell parts for the wand. Each has its own research
 Six more load only with another mod installed.
 
 - Warp Transfer (Warp Theory) pushes the caster's temporary warp onto another player, or hurts a monster with it.
-- Tithe (Sanguine Revelations) is a modifier that trades the caster's health for a stronger spell. Crimson Cult robes lower the price.
+- Tithe (Thaumaturgic Concilium or Sanguine Revelations) is a modifier that trades the caster's health for a stronger spell. Crimson Cult robes lower the price.
 - Hexblight (Tainted Magic) spills the caster's warp onto the target as afflictions.
 - Spirit Reap (Malum) makes creatures it kills drop their spirits.
 - Mana Drain (Botania) pulls mana from a player's mana items into the caster's own.

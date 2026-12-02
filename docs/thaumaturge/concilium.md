@@ -12,25 +12,40 @@ Thaumaturgic Concilium is a Thaumaturge port of [Thaumic Concilium](https://www.
 
 ## What packs can change
 
-Datapacks can change recipes, research, Chained Rift recipes, rift openings, mob spawns, sin auras and the Thaumaturge's trades.
+Datapacks can change recipes, research, Chained Rift recipes, rift openings, mob spawns, sin auras, the Thaumaturge's trades, the heads the Beheading enchantment takes, loot additions and the cult spell parts.
 
 ## What it adds
 
-A research tab of 64 entries and 13 new spell effects, such as the Vis Conductor and Warp Extraction. Mad Thaumaturges, Burned Witches and other new mobs roam the world, and crimson cultists hold the Crimson Avanpost. Flux rifts open where magic goes wrong, and the Hex of Predictability tames them. Late game brings the Crucible of Flesh and the Causal Bouillon dimension.
+A research tab of 64 entries and 13 new spell effects, such as the Vis Conductor and Warp Extraction. Mad Thaumaturges, Burned Witches and other new mobs roam the world, and crimson cultists hold the Crimson Avanpost. Flux rifts open where magic goes wrong. The Hex of Predictability tames them. Late game brings the Crucible of Flesh and the Causal Bouillon dimension.
+
+## Crimson Cult gear
+
+Sanguine Revelations is part of Thaumaturgic Concilium from 0.8.0. Its port of [New Crimson Revelations](https://github.com/Thaumic-Modding-Team/NewCrimsonRevelations) now sits in the Concilium research tab.
+
+Cultists drop Crimson Cloth and Crimson Plate, which make the Crimson Cult Sword, the Axe of Execution, the Pickaxe of Warped Distortion and recipes for Thaumaturge's cult robes, plate armour and Praetor armour. Crimson Archers join the cult's portals and fire primal arrows when Thaumic Wonders is installed. Their hauberk, hood and greaves can be worn.
+
+- Beheading, Chameleon and Vis Attunement infusion enchantments
+- Blinding Flash, Hex and Punch spell parts
+- Crimson Plate, Flesh and Magic Tallow golem materials
+- Four kinds of scribing tools
+- Runic rings, amulets and girdles
+- The Verdant Heart Band
+
+A Thaumaturge villager with its own tower trades for the new materials. Cultist leaders and ranger captains drop Ancient Crimson, Crimson Paladin and Crimson Ranger armour, which also turns up in Outer Lands crates. Taint seeds, swarms and the Overgrown Taintacle spawn in every tainted biome.
 
 ## Changed from the original
 
-- Golem cores are gone, and seals do their job.
+- Golem cores are gone. Seals do their job.
 - Shards are vis crystals.
 - Original bugs are fixed, like rifts growing past their maximum size.
 - The Botania parts and the Witchery imp deal are cut.
 
 ## Optional mods and limits
 
-Witchery, Ars Magica Legacy, Neo Vitae, Gadomancy Awakened, Thaumic Horizons, Thaumaturgic Bases and [Automagia](https://www.curseforge.com/projects/1796732) each add content, including five casting bracelets.
+Witchery, Ars Magica Legacy, Neo Vitae, Gadomancy Awakened, Thaumic Horizons, Thaumaturgic Bases and [Automagia](https://www.curseforge.com/projects/1796732) each add content, including five casting bracelets. [JEI](https://www.curseforge.com/projects/238222) adds info pages for the cult gear.
 
 ## Credits and licence
 
-Made by Oculifelis. Original Thaumic Concilium by Ilya3000 and BreadX22, released as CC0. Thaumaturge by Leclowndu93150 and contributors. Some textures are based on Thaumaturge's art. Terra-Cast Gem textures are recoloured from Malcolm Riley's unused-textures, under CC BY 4.0.
+Made by Oculifelis. Original Thaumic Concilium by Ilya3000 and BreadX22, released as CC0. Crimson Cult gear ported from New Crimson Revelations by IcarussOne, ACGaming, PessiMysterio, fakeginkgo and John_Carver, continuing Crimson Revelations by MobiusFlip. Thaumaturge by Leclowndu93150 and contributors. Some textures are based on Thaumaturge's art. Terra-Cast Gem textures are recoloured from Malcolm Riley's unused-textures, under CC BY 4.0.
 
 The licence is CC0-1.0, the same as the original.
