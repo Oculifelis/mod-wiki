@@ -1,5 +1,7 @@
 # Goetia Invoked
 
+![Goetia Invoked logo](../assets/goetia-logo.png){ width="128" align=right }
+
 An unofficial port of TeamRoots' Goetia 0.3.3 to Forge 1.20.1 and NeoForge 1.21.1, 26.1.2, 26.2 and 26.3. It is not made or supported by the original authors, so report port problems to Oculifelis. Original artwork and model geometry are kept.
 
 Goetia adds angelic and demonic alignment, 13 gesture-cast spells, chalk symbols, three summoned demons and blood rituals. Find ancient notes in dungeon chests to learn symbols, draw them with Demonic Chalk, and spend experience to activate them. The Soul Focus opens the gesture interface.

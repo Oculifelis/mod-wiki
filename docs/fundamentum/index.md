@@ -7,7 +7,7 @@ The source code is on GitHub at [Fundamentum-Source](https://github.com/Oculifel
 Fundamentum is a library mod and adds little on its own. Mods built on it use it for the systems they share, so their items,
 stats and events work together instead of each mod rolling its own. Nearly everything is set up through datapacks.
 
-These pages cover **1.36.0**, released for all five targets on November 17. See [Versions](versions.md) for the documented builds and the download link. The [shared systems guide](systems.md) covers stats, survival meters, multiblocks and the other additions.
+Fundamentum 2.1.0 is available on five Minecraft targets. See [Versions](versions.md) for downloads and requirements and [Shared systems](systems.md) for the player and pack features.
 
 Fundamentum requires [Curios](https://www.curseforge.com/projects/309927). [JEI](https://modrinth.com/mod/jei), REI and EMI are optional and show shared recipe pages where a matching viewer build exists.
 
@@ -15,21 +15,19 @@ JEI and REI are supported on 26.x; EMI support is on 1.21.1 and 1.20.1. [Portal 
 
 ## Mods that use Fundamentum
 
-??? note "Mods that require Fundamentum (3)"
+These nine mods declare Fundamentum as a required dependency in the following NeoForge 26.1.2 releases. Each guide lists the requirements for its other targets.
 
-    | Mod | What it builds on |
-    |---|---|
-    | [Ostentum](../ostentum/index.md) | Weapons, relics and summons built on Fundamentum's [wings](datapack/wings.md), [mounts](datapack/mounts.md), [hooks](datapack/hooks.md), [summons](datapack/summons.md) and [whips](datapack/whips.md). |
-    | [Flora Ferox](../floraferox/index.md) | Plant monsters, with wings, grappling hooks and whips for each family built on Fundamentum's (see [Built on Fundamentum](../floraferox/index.md#built-on-fundamentum)). |
-
-    | [Fieldframe Transit](../fieldframe-transit/index.md#built-on-fundamentum) | Curved transit tubes built on the shared curve code. |
-
-??? note "Mods with optional Fundamentum support"
-
-    | Mod | What it uses |
-    |---|---|
-    | [Arcana Varia](../arcanavaria/index.md#built-on-fundamentum) | Four cord whips and four scythe tuning files. |
-    | [Fieldframe](../fieldframe/index.md#built-on-fundamentum) | The Graviton Hook and powered whips on every version. Fieldframe requires Fundamentum. |
+| Mod | Release | Features |
+|---|---|---|
+| [Ostentum](../ostentum/index.md) | 1.9.10 | Summons, wings, relics and whips |
+| [Flora Ferox](../floraferox/index.md) | 1.23.0 | Plant bosses, grottos, wings and hooks |
+| [Arcana Varia](../arcanavaria/index.md) | 0.8.2 | Whips and scythe tuning |
+| [Fieldframe](../fieldframe/index.md) | 0.4.1 | Graviton Hook and powered whips |
+| [Fieldframe Frameworks](../fieldframe-frameworks/index.md) | 0.1.7 | Multiblock machines for Fieldframe |
+| [Fieldframe Transit](../fieldframe-transit/index.md) | 0.3.0 | Curves for passenger tubes |
+| [Mariculture](../mariculture/index.md) | 0.8.2 | Fishing, diving and its workshop |
+| [Slimy Circuits](../other/slimy-circuits.md) | 1.2.3 | Surface-mounted logic |
+| [Thaumaturgic Exploration](../thaumaturge/thaumicexploration.md) | 0.9.9 | Boots and magical equipment |
 
 ## For players
 

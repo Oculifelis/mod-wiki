@@ -1,5 +1,7 @@
 # Procella
 
+![Procella logo](../assets/procella_logo.png){ width="128" align=right }
+
 Procella swaps the world-wide weather for storm fronts that move across the Overworld. Rain falls only under a front,
 so it can pour on one village while the next one stays dry. A front shows on the horizon as a grey curtain of rain
 before it arrives, and cold biomes get auroras at night.

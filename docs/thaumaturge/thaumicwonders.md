@@ -1,12 +1,15 @@
-# Thaumic Wonders
+# Thaumaturgic Wonders
 
-Thaumic Wonders is a Thaumaturge port of [Thaumic Wonders](https://github.com/daedalus4096/ThaumicWonders) by daedalus4096. It adds alchemy tools, strange devices, the Primordial Accelerator and gear such as the Primal Destroyer and the Flying Carpet.
+![Thaumaturgic Wonders logo](../assets/thaumicwonders-logo.png){ width="128" align=right }
+
+Thaumaturgic Wonders is a Thaumaturge port of [Thaumic Wonders](https://github.com/daedalus4096/ThaumicWonders) by daedalus4096. It adds alchemy tools, strange devices, the Primordial Accelerator and gear such as the Primal Destroyer and the Flying Carpet.
 
 **Requires [Thaumaturge](https://www.curseforge.com/projects/1628024) 1.1.0 or newer.**
 
-| Minecraft | Loader | Documented build |
-|---|---|---|
-| 26.1.2 | NeoForge 26.1.2.71 or newer | 0.3.3 |
+| Minecraft | Loader | Public build | Required mods |
+|---|---|---|---|
+| 26.1.2 | NeoForge 26.1.2.71+ | [0.3.6.1](https://www.curseforge.com/minecraft/mc-mods/thaumaturgic-wonders/files/9861257) | Thaumaturge 1.1.0+ |
+| 1.21.1 | NeoForge 21.1.0+ | [0.3.6.1](https://www.curseforge.com/minecraft/mc-mods/thaumaturgic-wonders/files/9861253) | Thaumaturge 1.1.0+ |
 
 [CurseForge project](https://www.curseforge.com/projects/1806408) · [Other Thaumaturge addons](index.md)
 
@@ -32,15 +35,12 @@ Gear covers the Primal Destroyer, the Flying Carpet, Void Fortress armour, Night
 - Vis crystals are Thaumaturge essentia crystals.
 - Shimmerleaf, Cinderpearl and Vishroom are new crop blocks.
 
-<details>
-<summary>Optional mods and limits</summary>
+??? note "Optional mods and limits"
 
-[JEI](https://www.curseforge.com/projects/238222) adds info pages.
+    [JEI](https://www.curseforge.com/projects/238222) adds info pages.
 
 ## Credits and licence
 
 Made by Oculifelis. Original Thaumic Wonders by daedalus4096, with art by Loreli. Thaumaturge by Leclowndu93150 and contributors. Some textures are based on Thaumaturge's art by Leclowndu93150.
 
 The licence is MIT.
-
-</details>

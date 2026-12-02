@@ -1,12 +1,15 @@
 # Thaumaturgic Concilium
 
+![Thaumaturgic Concilium logo](../assets/concilium-logo.png){ width="128" align=right }
+
 Thaumaturgic Concilium is a Thaumaturge port of [Thaumic Concilium](https://www.curseforge.com/projects/1056309) by Ilya3000 and BreadX22. It adds 13 spell effects, crimson cultists, flux rifts and flesh alchemy.
 
-**Requires [Thaumaturge](https://www.curseforge.com/projects/1628024) 1.1.0 or newer, [Curios](https://www.curseforge.com/projects/309927) 15 or newer, [Thaumaturgic Tinkerer](https://www.curseforge.com/projects/1802868) 0.9.3 or newer and [Forsaken Magic](https://www.curseforge.com/projects/1802941) 0.7.2 or newer.**
+**Requires** [Thaumaturge](https://www.curseforge.com/projects/1628024), [Curios](https://www.curseforge.com/projects/309927), [Thaumaturgic Tinkerer](https://www.curseforge.com/projects/1802868) and [Forsaken Magic](https://www.curseforge.com/projects/1802941). Use the minimum versions listed for your Minecraft target below.
 
-| Minecraft | Loader | Documented build |
-|---|---|---|
-| 26.1.2 | NeoForge 26.1.2.122 or newer | 0.6.0 |
+| Minecraft | Loader | Public build | Required mods |
+|---|---|---|---|
+| 26.1.2 | NeoForge 26.1.2.71+ | [0.6.1.1](https://www.curseforge.com/minecraft/mc-mods/thaumaturgic-concilium/files/9844739) | Curios 15+, Thaumaturge 1.1.0+, Thaumaturgic Tinkerer 0.9.3+, Forsaken Magic 0.7.2+ |
+| 1.21.1 | NeoForge 21.1.259+ | [0.6.1.1](https://www.curseforge.com/minecraft/mc-mods/thaumaturgic-concilium/files/9844738) | Curios 9.0.0+, Thaumaturge 1.1.0+, Thaumaturgic Tinkerer 1.1.0+, Forsaken Magic 0.13.0+ |
 
 [CurseForge project](https://www.curseforge.com/projects/1802963) · [Other Thaumaturge addons](index.md)
 

@@ -1,6 +1,6 @@
 # Weekly Updates
 
-Atramentum and Tempestas get a new update every week. Each post below lists what changed that week, newest first.
+Dated build notes for [Atramentum](../atramentum/index.md) and [Tempestas](../tempestas/index.md), newest first. Each mod guide lists its current builds.
 
 | Week | Mods | Theme |
 |---|---|---|

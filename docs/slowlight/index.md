@@ -18,7 +18,7 @@ The source code is on GitHub at [Slowlight-Source](https://github.com/Oculifelis
 weather), Jade (how long a kiln, Sandglass or Keepsake Urn has left), Patchouli (*A Slow Almanac*), KubeJS, Create,
 Chipped, Rechiseled, and the mods under [Other mods](items.md#other-mods).
 
-The latest build is 0.9.2 for Forge 1.20.1 and NeoForge 1.21.1, 26.1.2, 26.2 and 26.3. See [Versions](versions.md) for the differences between them.
+The public build is 0.9.5 for Forge 1.20.1 and NeoForge 1.21.1, 26.1.2, 26.2 and 26.3. See [Versions](versions.md) for the differences between them.
 
 [Waystones and Nightfall](waystones.md) add paired stones that send stacks across dimensions, moon and cellar recipes, the Moondial, and the Letter to Later.
 
@@ -46,7 +46,6 @@ By **Oculifelis**.
 
 The Pressed Flower petal shapes are cut from vanilla Pink Petals and Wildflowers, Lithoform's wisteria petals and
 petal litter (Apache-2.0), World of Wonder's mellow petals (LGPL-3.0), and Cosmopolitan's and Maple's petals (MIT).
-
 
 ## Compatibility
 

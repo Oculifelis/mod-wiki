@@ -1,14 +1,20 @@
 # Versions
 
-**1.21.1 NeoForge** is the main version. The table gives the latest built jar for each target. See [CurseForge](https://www.curseforge.com/projects/1786927) for downloads.
+**1.21.1 NeoForge** is the main version. The table gives the public build for each main target. See [CurseForge](https://www.curseforge.com/projects/1786927) for downloads.
 
 | Minecraft | Loader | Slowlight | KubeJS | Almanac (Patchouli) | Aerial Hell compat | What differs |
 |---|---|---|---|---|---|---|
-| **1.21.1** | NeoForge 21.1 | 0.9.2 | yes | yes | yes | nothing: the main version |
-| 1.20.1 | Forge 47.4 | 0.9.2 | `event.custom` only | yes | yes | [a few small cuts](#1201-forge) |
-| 26.1.2 | NeoForge 26.1.2 | 0.9.2 | yes | yes | yes | [the Ember Kiln's heat](#2612-neoforge) |
-| 26.2 | NeoForge 26.2 | 0.9.2 | no build exists | no | no Aerial Hell build | [no Patchouli](#262-and-263-neoforge) |
-| 26.3 | NeoForge 26.3 | 0.9.2 | no build exists | no | no Aerial Hell build | [no Patchouli](#262-and-263-neoforge) |
+| **1.21.1** | NeoForge 21.1 | 0.9.5 | yes | yes | yes | nothing: the main version |
+| 1.20.1 | Forge 47.4 | 0.9.5 | `event.custom` only | yes | yes | [a few small cuts](#1201-forge) |
+| 26.1.2 | NeoForge 26.1.2 | 0.9.5 | yes | yes | yes | [the Ember Kiln's heat](#2612-neoforge) |
+| 26.2 | NeoForge 26.2 | 0.9.5 | no build exists | no | no Aerial Hell build | [no Patchouli](#262-and-263-neoforge) |
+| 26.3 | NeoForge 26.3 | 0.9.5 | no build exists | no | no Aerial Hell build | [no Patchouli](#262-and-263-neoforge) |
+
+Older CurseForge file tags include [26.1, 0.9.1](https://www.curseforge.com/minecraft/mc-mods/slowlight/files/9553835), [26.1.1, 0.9.1](https://www.curseforge.com/minecraft/mc-mods/slowlight/files/9553835), [1.20, 0.9.1](https://www.curseforge.com/minecraft/mc-mods/slowlight/files/9553833).
+
+## Changes in 0.9.5
+
+Lockers and reinforced lockers accept locks and keys. Gloamwood blocks weather and can be waxed or scraped. With Colorfly installed, firefly lanterns keep night-only kiln recipes ageing during the day. Firefly Mead ages over three nights.
 
 ## Changes in 0.9.2
 

@@ -1,6 +1,8 @@
 # Spartan Weaponry (Unofficial)
 
-An unofficial port of Spartan Weaponry by ObliviousSpartan to NeoForge 26.1.2. It builds on Mai-xiyu's NeoForge port, keeps the same mod id and content, and is not made or supported by ObliviousSpartan. Report port problems to Oculifelis.
+![Spartan Weaponry (Unofficial) logo](../assets/spartan-weaponry-logo.png){ width="128" align=right }
+
+An unofficial port of Spartan Weaponry by ObliviousSpartan to NeoForge 26.1.2, 26.2 and 26.3. It builds on Mai-xiyu's NeoForge port, keeps the same mod id and content, and is not made or supported by ObliviousSpartan. Report port problems to Oculifelis.
 
 Spartan Weaponry adds a large set of weapons to Minecraft, including swords, polearms, blunt weapons and ranged weapons, in the metals of the base game. [Spartan Compat](../other/spartan-compat.md) adds these weapons in the metals and gems of other mods.
 
@@ -40,7 +42,11 @@ The config covers explosives and ammunition.
 
 ## Versions and requirements
 
-Requires Minecraft 26.1.2 and NeoForge 26.1.2.122 or newer. The documented build is 1.0.8.
+| Minecraft | Loader | Public build |
+|---|---|---|
+| 26.3 | NeoForge 26.3.0.76+ | [1.0.8](https://www.curseforge.com/minecraft/mc-mods/spartan-weaponry-unofficial-unofficial/files/9821697) |
+| 26.2 | NeoForge 26.2.0.57+ | [1.0.8](https://www.curseforge.com/minecraft/mc-mods/spartan-weaponry-unofficial-unofficial/files/9821696) |
+| 26.1.2 | NeoForge 26.1.2.122+ | [1.0.8](https://www.curseforge.com/minecraft/mc-mods/spartan-weaponry-unofficial-unofficial/files/9788407) |
 
 [CurseForge project](https://www.curseforge.com/minecraft/mc-mods/spartan-weaponry-unofficial-unofficial) · [Other ports](index.md)
 

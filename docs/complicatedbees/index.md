@@ -18,7 +18,7 @@ this port.
 The mod needs nothing but NeoForge. It works with [JEI](https://www.curseforge.com/projects/238222) (mutation and
 centrifuge recipes) and [Jade](https://www.curseforge.com/projects/324717) (a housing's state on the block) when they are installed.
 
-It runs on NeoForge for Minecraft 26.1.2, 26.2 and 26.3, all at 3.6.2-port.7.
+It runs on NeoForge for Minecraft 26.1.2, 26.2 and 26.3, all at 3.6.2-port.8.
 [On CurseForge](https://www.curseforge.com/projects/1794903). The original's EMI plugin is kept in the source but left
 out of this build, because EMI has no 26.x release yet.
 
@@ -55,6 +55,10 @@ original mod's and are explained on its [GitHub wiki](https://github.com/ACCBDD/
 `complicated_bees:<name>`. Frame and upgrade stats are data maps, `data_maps/item/frame_modifier.json` and
 `data_maps/item/upgrade_modifier.json`, and a pack only needs the entries it changes, for example
 `{ "values": { "complicated_bees:waxed_frame": { "productivity": 2.0 } } }`. Biomes O' Plenty nest spawns that pointed at BoP biomes which no longer exist were removed.
+
+## Changes in port.8
+
+Breaking bee blocks drops their items again. Apiarist armour also has its worn texture.
 
 ## Credits
 

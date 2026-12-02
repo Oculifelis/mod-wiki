@@ -1,12 +1,14 @@
 # Thaumaturgic Bases
 
+![Thaumaturgic Bases logo](../assets/thaumicbases-logo.png){ width="128" align=right }
+
 Thaumaturgic Bases is a Thaumaturge port of [Thaumic Bases](https://www.curseforge.com/projects/232192) by Modbder. It adds Thauminite gear, magical crops and trees, node foci and the Revolver.
 
 **Requires [Thaumaturge](https://www.curseforge.com/projects/1628024) 1.1.0 or newer.**
 
-| Minecraft | Loader | Documented build |
-|---|---|---|
-| 26.1.2 | NeoForge 26.1.2.122 or newer | 0.7.0 |
+| Minecraft | Loader | Public build | Required mods |
+|---|---|---|---|
+| 26.1.2 | NeoForge 26.1.2.122+ | [0.7.0](https://www.curseforge.com/minecraft/mc-mods/thaumic-bases-thaumaturge-port/files/9613377) | Thaumaturge 1.1.0+ |
 
 [CurseForge project](https://www.curseforge.com/projects/1802953) · [Other Thaumaturge addons](index.md)
 
@@ -25,10 +27,9 @@ The research tab has 112 entries. Thauminite tools and armour, new wand rods, cr
 - The Peaceful Sapling stops at 12 animals within 8 blocks.
 - Old vanilla-look blocks, Concentrated Taint and the poisoned revolver upgrade are cut.
 
-<details>
-<summary>Optional mods and limits</summary>
+??? note "Optional mods and limits"
 
-[JEI](https://www.curseforge.com/projects/238222) adds info pages and anvil and furnace listings. With Neo Vitae, demons count for a revolver upgrade, and with Witchery, werewolves count for the silver upgrade. Feature switches are in `config/thaumaturgicbases-startup.toml`.
+    [JEI](https://www.curseforge.com/projects/238222) adds info pages and anvil and furnace listings. With Neo Vitae, demons count for a revolver upgrade, and with Witchery, werewolves count for the silver upgrade. Feature switches are in `config/thaumaturgicbases-startup.toml`.
 
 ## Credits and licence
 

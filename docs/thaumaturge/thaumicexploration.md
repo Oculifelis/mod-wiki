@@ -1,12 +1,15 @@
-# Thaumic Exploration
+# Thaumaturgic Exploration
 
-Thaumic Exploration is a Thaumaturge port of [Thaumic Exploration](https://github.com/GTNewHorizons/Thaumic_Exploration) by Flaxbeard and contributors, in the GTNewHorizons fork. It adds wand cores and caps, rings, binding seals, urns and a set of soul machines.
+![Thaumaturgic Exploration logo](../assets/thaumicexploration-logo.png){ width="128" align=right }
 
-**Requires [Thaumaturge](https://www.curseforge.com/projects/1628024) 1.1.0 or newer.**
+Thaumaturgic Exploration is a Thaumaturge port of [Thaumic Exploration](https://github.com/GTNewHorizons/Thaumic_Exploration) by Flaxbeard and contributors, in the GTNewHorizons fork. It adds wand cores and caps, rings, binding seals, urns and a set of soul machines.
 
-| Minecraft | Loader | Documented build |
-|---|---|---|
-| 26.1.2 | NeoForge 26.1.2.71 or newer | 0.9.6 |
+Requires [Thaumaturge](https://www.curseforge.com/projects/1628024) 1.1.0+ and [Fundamentum](../fundamentum/index.md) 2.0.0+.
+
+| Minecraft | Loader | Public build | Required mods |
+|---|---|---|---|
+| 26.1.2 | NeoForge 26.1.2.71+ | [0.9.9](https://www.curseforge.com/minecraft/mc-mods/thaumaturgic-exploration/files/9830771) | Thaumaturge 1.1.0+, Fundamentum 2.0.0+ |
+| 1.21.1 | NeoForge 21.1.0+ | [0.9.9](https://www.curseforge.com/minecraft/mc-mods/thaumaturgic-exploration/files/9830770) | Thaumaturge 1.1.0+, Fundamentum 2.0.0+ |
 
 [CurseForge project](https://www.curseforge.com/projects/1806406) · [Other Thaumaturge addons](index.md)
 
@@ -33,15 +36,16 @@ Machines include the Thaumic Replicator, the Soul Brazier, the Crucible of Souls
 - Wand parts use Thaumaturge's rod and cap registries.
 - The debug commands and the parts that were commented out in the original are cut.
 
-<details>
-<summary>Optional mods and limits</summary>
+??? note "Optional mods and limits"
 
-[JEI](https://www.curseforge.com/projects/238222) adds info pages for the Think Tank and Replicator, and Jade shows tooltips for the bound jar and Soul Brazier.
+    [JEI](https://www.curseforge.com/projects/238222) adds info pages for the Think Tank and Replicator, and Jade shows tooltips for the bound jar and Soul Brazier.
+
+## Primal rings
+
+In 0.9.9 each primal ring reduces the cost of its own aspect. On 26.1.2 the optional Caster’s Gauntlet integration adds Sojourner’s and Mechanist’s finger caps and an amber circuit inlay.
 
 ## Credits and licence
 
 Made by Oculifelis. Original mod and textures by Flaxbeard and contributors, with the GTNewHorizons maintainers. Thaumaturge by Leclowndu93150 and contributors. Some textures are based on Thaumaturge's art by Leclowndu93150.
 
 The licence is CC BY-NC-SA 4.0, the same as the original.
-
-</details>

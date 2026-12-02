@@ -1,5 +1,7 @@
 # Colorfly (Unofficial)
 
+![Colorfly (Unofficial) logo](../assets/colorfly-logo.png){ width="128" align=right }
+
 An unofficial port of Colorfly by feDoran to Fabric on 1.20.1, 1.21.1, 26.1.2, 26.2 and 26.3, Forge on 1.20.1 and NeoForge on 1.21.1, 26.1.2, 26.2 and 26.3. It is not made or supported by feDoran. Report port problems to Oculifelis.
 
 Colorfly adds two firefly mobs, the Greenfly and the Bluefly, that blink with the time of day, the weather and nearby mobs. Right-click one with a glass bottle to capture it, then craft the bottle into a lantern or release it.
@@ -38,7 +40,7 @@ Colorflies released from a bottle or given a name tag do not despawn. Spiders an
 
 ## Versions and requirements
 
-The documented build is 1.0.0-port.2. Requires Fabric API on Fabric. GeckoLib is not needed. Thaumaturge is optional.
+This guide covers the built 1.0.0-port.2 package. The public download on December 2 is 1.0.0-port.1. Requires Fabric API on Fabric. GeckoLib is not needed. Thaumaturge is optional.
 
 | Minecraft | Loaders |
 |---|---|

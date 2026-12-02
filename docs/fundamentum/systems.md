@@ -1,6 +1,6 @@
 # Shared systems
 
-These systems are in the documented Fundamentum 1.36.0 builds. They let a pack or an addon supply the content while the library handles the shared behavior.
+These systems are available in Fundamentum 2.1.0. They let a pack or an addon supply the content while the library handles the shared behavior.
 
 ## Stats and survival
 

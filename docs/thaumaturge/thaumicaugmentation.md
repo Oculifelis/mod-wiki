@@ -1,5 +1,7 @@
 # Thaumic Augmentation
 
+![Thaumic Augmentation logo](../assets/thaumicaugmentation-logo.png){ width="128" align=right }
+
 Thaumic Augmentation is a Thaumaturge port of [Thaumic Augmentation](https://github.com/TheCodex6824/ThaumicAugmentation) by TheCodex6824. It adds wards, impetus machines, rift studies, the Emptiness dimension, the Eldritch Spire and flight and weapon gear.
 
 **Requires [Thaumaturge](https://www.curseforge.com/projects/1628024) 1.1.0 or newer.**
@@ -7,6 +9,8 @@ Thaumic Augmentation is a Thaumaturge port of [Thaumic Augmentation](https://git
 | Minecraft | Loader | Documented build |
 |---|---|---|
 | 26.1.2 | NeoForge 26.1.2.71 or newer | 1.0.6 |
+
+CurseForge listed no public files for this project on December 2, 2026. The table describes the documented build.
 
 [CurseForge project](https://www.curseforge.com/projects/1806410) · [Other Thaumaturge addons](index.md)
 
@@ -31,15 +35,12 @@ Gear includes Thaumium and Voidseer Caster's Gauntlets with augments, the Elytra
 - Item data lives in data components, not NBT.
 - The Voidseer gauntlet's wide aura draw is cut.
 
-<details>
-<summary>Optional mods and limits</summary>
+??? note "Optional mods and limits"
 
-[JEI](https://www.curseforge.com/projects/238222) adds info pages.
+    [JEI](https://www.curseforge.com/projects/238222) adds info pages.
 
 ## Credits and licence
 
 Made by Oculifelis. Original Thaumic Augmentation by TheCodex6824. Thaumaturge by Leclowndu93150 and contributors. Some textures are based on Thaumaturge's art by Leclowndu93150. Icons derived from game-icons.net by Lorc and Delapouite, CC BY 3.0.
 
 The licence is LGPL-3.0-or-later, the same as the original.
-
-</details>

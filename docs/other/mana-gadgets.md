@@ -32,6 +32,6 @@ Botania and Building Gadgets 2 are both required.
 
 [CurseForge project](https://www.curseforge.com/projects/1803149)
 
-## Credits and license
+## Credits and licence
 
 Made by Oculifelis, under MIT. Building Gadgets 2 is by Direwolf20 and the Building Gadgets team; Botania is by Vazkii and the Botania team.

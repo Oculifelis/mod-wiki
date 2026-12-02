@@ -1,5 +1,7 @@
 # Arcana Naturae
 
+![Arcana Naturae logo](../assets/magianaturalis-logo.png){ width="128" align=right }
+
 Arcana Naturae is a Thaumaturge port of [Magia Naturalis](https://www.curseforge.com/projects/1365176) by Elenterius. It adds area sickles, Arcane Chests, Evil Trunks and the Phenomorphous Stone.
 
 **Requires [Thaumaturge](https://www.curseforge.com/projects/1628024) 1.1.0 or newer.**
@@ -7,6 +9,8 @@ Arcana Naturae is a Thaumaturge port of [Magia Naturalis](https://www.curseforge
 | Minecraft | Loader | Documented build |
 |---|---|---|
 | 26.1.2 | NeoForge 26.1.2.122 or newer | 0.9.0 |
+
+CurseForge listed no public files for this project on December 2, 2026. The table describes the documented build.
 
 [CurseForge project](https://www.curseforge.com/projects/1802948) · [Other Thaumaturge addons](index.md)
 
@@ -25,10 +29,9 @@ The research tab has 20 entries. Thaumium and Void Sickles reap crops in an area
 - Crashes, uneven sickle breaks and chests losing items are fixed.
 - Taintman, Taint Breeder and the developer tools are cut.
 
-<details>
-<summary>Optional mods and limits</summary>
+??? note "Optional mods and limits"
 
-[JEI](https://www.curseforge.com/projects/238222) adds the stone's cycles and 19 info pages. With [Curios](https://www.curseforge.com/projects/309927), the Enderic Focus Pouch fits a belt slot. The pouch opens the ender chest but does not hand foci to the wand.
+    [JEI](https://www.curseforge.com/projects/238222) adds the stone's cycles and 19 info pages. With [Curios](https://www.curseforge.com/projects/309927), the Enderic Focus Pouch fits a belt slot. The pouch opens the ender chest but does not hand foci to the wand.
 
 ## Credits and licence
 

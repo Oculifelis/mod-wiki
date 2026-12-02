@@ -1,5 +1,7 @@
 # Wondrous Wilds (Unofficial)
 
+![Wondrous Wilds (Unofficial) logo](../assets/wondrous-wilds-logo.png){ width="128" align=right }
+
 An unofficial port of Wondrous Wilds by Neffa to Fabric on 1.20.1, 1.21.1, 26.1.2, 26.2 and 26.3, Forge on 1.20.1 and NeoForge on 1.21.1, 26.1.2, 26.2 and 26.3. It is not made or supported by Neffa, so report port problems to Oculifelis.
 
 Wondrous Wilds adds the Firefly and the Woodpecker, nest boxes, hollow logs, and new trees and plants for birch forests and other Overworld biomes.
@@ -27,16 +29,18 @@ Fireflies can land on mobs. Woodpeckers drum on logs, peck at blocks, build nest
 
 ## Blocks and items
 
-- Violets in purple, pink, red and white, with potted versions.
-- Small Polypore and Big Polypore.
-- Yellow, Orange and Red Birch Leaves.
-- Dead logs and dead wood for oak, spruce, birch, jungle, acacia, dark oak, mangrove, crimson and warped.
-- Hollow logs, hollow dead logs and hollow stripped logs for the same nine types.
-- Tree Hollows for oak, spruce, birch, jungle, acacia, dark oak and mangrove.
-- Birch Nest Box.
-- Woodpecker Crest Feather.
-- Scroll of Secrets.
-- Lovifier, which instantly tames any tameable Wondrous Wilds mob.
+| Picture | Name | What it adds |
+|---|---|---|
+| ![purple violet](img/purple_violet.png){ .mc-icon } | Violets | Purple, pink, red and white flowers, each with a potted form. |
+| ![small polypore](img/small_polypore.png){ .mc-icon } | Polypores | Small and Big Polypore. |
+|  | Birch leaves | Yellow, orange and red variants. |
+| ![dead oak log](img/dead_oak_log.png){ .mc-icon } | Dead wood | Logs and wood for seven Overworld wood types plus crimson and warped. |
+|  | Hollow logs | Regular, dead and stripped hollow variants for those nine wood types. |
+| ![oak tree hollow](img/oak_tree_hollow.png){ .mc-icon } | Tree Hollows | Oak, spruce, birch, jungle, acacia, dark oak and mangrove. |
+| ![birch nest box](img/birch_nest_box.png){ .mc-icon } | Birch Nest Box | Woodpeckers build nests here. |
+| ![woodpecker crest feather](img/woodpecker_crest_feather.png){ .mc-icon } | Woodpecker Crest Feather | A woodpecker can drop a feather. |
+| ![scroll of secrets nest box](img/scroll_of_secrets_nest_box.png){ .mc-icon } | Scroll of Secrets | The nest-box scroll. |
+| ![lovifier](img/lovifier.png){ .mc-icon } | Lovifier | Tames a tameable Wondrous Wilds mob. |
 
 ## Config
 
@@ -54,7 +58,7 @@ The config is made with Cloth Config and is named `wondrouswilds`.
 
 ## Versions and requirements
 
-Requires GeckoLib and Cloth Config, plus Fabric API on Fabric. The documented build is 1.1.7.2.
+Requires GeckoLib and Cloth Config, plus Fabric API on Fabric. This guide covers the built 1.1.7.2 package. The public download on December 2 is 1.1.7.1.
 
 | Minecraft | Loader | GeckoLib | Cloth Config |
 |---|---|---|---|

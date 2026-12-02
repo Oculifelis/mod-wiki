@@ -9,11 +9,12 @@ safe room where arrows slow to a crawl.
 **Requires** [Fundamentum](../fundamentum/index.md), [Ostentum](../ostentum/index.md) and
 [Curios](https://www.curseforge.com/projects/309927). [Jade](https://www.curseforge.com/projects/324717) is optional.
 
-| Minecraft | Loader | Lararium | Fundamentum | Ostentum |
-|---|---|---|---|---|
-| 26.1.2 | NeoForge | 0.2.0 | 2.0.0 or newer | 1.9.10 or newer |
+| Minecraft | Loader | Documented build | Required mods |
+|---|---|---|---|
+| 26.1.2 | NeoForge | 0.3.0 | Fundamentum 2.0.0+, Ostentum 1.9.0+, Curios 15.0.0+ |
+| 26.2 | NeoForge | 0.3.0 | Fundamentum 2.0.0+, Ostentum 1.9.0+, Curios 16.0.0+ |
 
-This guide covers the built **0.2.0** jar. It is not released yet.
+Build 0.3.0 was uploaded for the targets above. The public file list was empty on December 2, 2026. A taught Listener can repeat its eight beats when called. Sneak-use a Tuning Fork with Hollow Thread in your off hand to change its answering mode.
 
 Each room runs on a Hollow Heart, a block that sits on the room's floor. The shape of the room decides what it does,
 so it can be built from any blocks and fit any base. A Tuning Fork shows where the walls have gaps, and amethyst

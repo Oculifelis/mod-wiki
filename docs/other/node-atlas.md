@@ -1,15 +1,21 @@
 # Node Atlas
 
+![Node Atlas logo](../assets/node-atlas-logo.png){ width="128" align=right }
+
 Node Atlas keeps a log of found aura nodes and points an arrow back to the one that is needed. Logged nodes also show on JourneyMap, Xaero's maps and FTB Chunks. This is a client addon for [Thaumaturge](https://www.curseforge.com/projects/1628024), based on Thaumcraft Node Tracker by Dyonovan and GTNewHorizons.
 
 **Requires** Thaumaturge 1.1.0 or newer. It goes on the client and adds nothing to a dedicated server.
 
-| Minecraft | Loader | Node Atlas |
-|---|---|---|
-| 26.1.2 | NeoForge 26.1.2.122 or newer | 0.2.0 |
-| 1.21.1 | NeoForge 21.1.259 or newer | 0.2.0 |
+| Minecraft | Loader | Public build | Required mods |
+|---|---|---|---|
+| 26.1.2 | NeoForge 26.1.2.71+ | [0.3.1](https://www.curseforge.com/minecraft/mc-mods/node-atlas/files/9966040) | Thaumaturge 1.1.0+ |
+| 1.21.1 | NeoForge 21.1.259+ | [0.3.1](https://www.curseforge.com/minecraft/mc-mods/node-atlas/files/9966039) | Thaumaturge 1.1.0+ |
 
 [Public downloads](https://www.curseforge.com/projects/1796713)
+
+## Changes in 0.3.1
+
+Worlds and servers with similar names now keep separate logs. A scan preserves a damaged log, and a message reports a failed save. The list fits on screen at large GUI scales.
 
 ## Using the log
 

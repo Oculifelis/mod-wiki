@@ -12,7 +12,7 @@ and drive it, the same way they drive a single chassis. Still no pipes and no ca
 
 ![Frame Casing, Frame Core, Vault, Tank, Cell, Crucible, Arc Electrode and Cooling Fin; Gantry Controller, Head and Rail, Containment Coil, Field Magnet, Plasma Injector and Plasma Probe](img/blocks.png)
 
-Frameworks requires [Fieldframe](../fieldframe/index.md) 0.3.7 or newer, [Fundamentum](https://www.curseforge.com/projects/1765941) and [Metallurgy: Recast](../metallurgy/index.md). It works with [JEI](https://www.curseforge.com/projects/238222),
+Frameworks requires [Fieldframe](../fieldframe/index.md) at the [minimum for your target](../fieldframe/versions.md), [Fundamentum](https://www.curseforge.com/projects/1765941) and [Metallurgy: Recast](../metallurgy/index.md). It works with [JEI](https://www.curseforge.com/projects/238222),
 [Jade](https://www.curseforge.com/projects/324717), [KubeJS](https://www.curseforge.com/projects/238086) when they are installed.
 
 Frameworks is data-driven. Frame sizes, power costs, alloy recipes and reactor values are datapack files; see the table further down.

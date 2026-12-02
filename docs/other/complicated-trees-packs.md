@@ -135,10 +135,36 @@ error the log reports and run `/reload` again. A bad update is rejected and the 
 Some trees from other mods have their own growth code that uses block entities or side effects. Plant a test tree of
 every species and check the result. Trees with several saplings are not supported.
 
-The feature form:
+To use a configured feature, use this version of the Gloamwood species file.
 
 ```json
-"growth": {"type": "complicated_trees:configured_feature", "feature": "slowlight:gloamwood"}
+{
+  "schema_version": 1,
+  "requires_mods": [
+    "slowlight"
+  ],
+  "display_name": "Gloamwood",
+  "source_sapling": "slowlight:gloamwood_sapling",
+  "recognition": {
+    "leaves": [
+      "slowlight:gloamwood_leaves"
+    ],
+    "logs": [
+      "slowlight:gloamwood_log",
+      "slowlight:gloamwood_wood",
+      "slowlight:stripped_gloamwood_log",
+      "slowlight:stripped_gloamwood_wood"
+    ]
+  },
+  "growth": {
+    "type": "complicated_trees:configured_feature",
+    "feature": "slowlight:gloamwood"
+  },
+  "default_genes": {
+    "complicated_trees:fertility": "complicated_trees:fertile",
+    "complicated_trees:maturation": "complicated_trees:quick"
+  }
+}
 ```
 
 The feature must only place blocks listed under `recognition`. It gives no control over height or width.

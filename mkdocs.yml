@@ -1,3 +1,4 @@
+site_url: https://oculifelis.github.io/mod-wiki/
 site_name: Oculifelis's Mods
 site_description: Guides for Oculifelis's Minecraft mods
 site_author: Oculifelis
@@ -130,8 +131,8 @@ nav:
       - Sanguine Revelations: thaumaturge/crimsonrevelations.md
       - Thaumic Augmentation: thaumaturge/thaumicaugmentation.md
       - Thaumic Boots: thaumaturge/thaumicboots.md
-      - Thaumic Exploration: thaumaturge/thaumicexploration.md
-      - Thaumic Wonders: thaumaturge/thaumicwonders.md
+      - Thaumaturgic Exploration: thaumaturge/thaumicexploration.md
+      - Thaumaturgic Wonders: thaumaturge/thaumicwonders.md
       - Thaumaturgic Aromara: thaumaturge/aromara.md
       - Tainted Thaumaturgy: thaumaturge/taintedmagic.md
       - Fieldframe Arcana: fieldframe-arcana/index.md
@@ -141,6 +142,7 @@ nav:
           - complicatedbees/index.md
           - Items and machines: complicatedbees/items.md
       - Genetic Industry Unofficial: ports/genetic-industry/index.md
+      - Apimancy: bees/apimancy.md
       - Complicated Career Bees: bees/complicated-career-bees.md
       - Complicated Trees:
           - other/complicated-trees.md
@@ -148,6 +150,7 @@ nav:
   - Ports:
       - ports/index.md
       - Blazing Bamboo (Unofficial): blazingbamboo/index.md
+      - Creature Feature Unofficial: ports/creature-feature.md
       - Boss Checklist (Unofficial): ports/boss-checklist.md
       - Wondrous Wilds (Unofficial): ports/wondrous-wilds.md
       - Arcane Archives Unsealed: ports/arcane-archives.md
@@ -183,8 +186,14 @@ nav:
       - GT Spartan Modern: other/gt-spartan.md
       - Mana Prospector: other/mana-prospector.md
       - ThaumJS: other/thaumjs.md
+      - Campanile: other/campanile.md
+      - Perigee: other/perigee.md
+      - Votum: other/votum.md
+      - Fulgurum: other/fulgurum.md
+      - GraviSuit Contra: other/gravisuit-contra.md
       - Slimy Circuits: other/slimy-circuits.md
       - Spartan x Better Combat: other/spartan-bettercombat.md
 
 exclude_docs: |
   **/old/
+  /description/**/*.md

@@ -40,3 +40,59 @@ Arcana Varia 0.8.0 ships four definitions under `data/arcanavaria/fundamentum/sc
 ```
 
 The four files set damage and reach and name the available moves. The Void and Exanimator files also set `harvest_souls.heal_per_soul` to 1. The Elemental file maps `crescent_wave` to `sneak_use`. Copy the matching file and change the values you want to retune.
+
+## Flail kinds and materials
+
+Fundamentum 2.1.0 on NeoForge 26.1.2 ships six flail kinds and eleven materials. To change one, put a JSON file at the same path in a datapack. The kind sets the head and chain geometry. The material sets motion, contact effects, colours and sound.
+
+### Ball and chain
+
+`data/fundamentum/fundamentum/flail_kinds/ball_and_chain.json`
+
+```json
+{
+  "head_count": 1,
+  "chain_length": 2.4,
+  "chain_segments": 9,
+  "impact_radius": 0.6
+}
+```
+
+| Field | Meaning |
+|---|---|
+| `head_count` | Number of heads. |
+| `chain_length`, `chain_segments` | Length of the chain and the number of segments along it. |
+| `impact_radius` | Radius around a head impact. |
+
+### Bone material
+
+`data/fundamentum/fundamentum/flail_materials/bone.json`
+
+```json
+{
+  "head_mass": 0.7,
+  "inertia": 0.8,
+  "stiffness": 0.25,
+  "damping": 0.07,
+  "bounce": 0.35,
+  "impact": {
+    "effects": [
+      {
+        "id": "minecraft:weakness",
+        "seconds": 3,
+        "amplifier": 0
+      }
+    ]
+  },
+  "sound": "minecraft:entity.skeleton.hurt",
+  "head_color": "#E3DCC2",
+  "chain_color": "#B8B094"
+}
+```
+
+| Field | Meaning |
+|---|---|
+| `head_mass`, `inertia` | Weight and resistance to changes in motion. |
+| `stiffness`, `damping`, `bounce` | Chain response, loss of motion and rebound. |
+| `impact.effects` | Effects on contact, with duration in seconds and zero-based amplifier. |
+| `sound`, `head_color`, `chain_color` | Sound event and colours of the head and chain. |

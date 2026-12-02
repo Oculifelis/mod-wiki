@@ -1,6 +1,20 @@
 # Versions
 
-Mariculture 0.8.0 comes in five editions with the same content. What differs is which other mods each can work with.
+| Minecraft | Loader | Public build | Required mods |
+|---|---|---|---|
+| 26.3 | NeoForge `[26.3,26.4)` | [0.8.2](https://www.curseforge.com/minecraft/mc-mods/mariculture-reborn/files/9866656) | Fundamentum 1.37.0+, Curios 17.0.0+ |
+| 26.2 | NeoForge `[26.2,26.3)` | [0.8.2](https://www.curseforge.com/minecraft/mc-mods/mariculture-reborn/files/9866664) | Fundamentum 1.37.0+, Curios 16.0.0+ |
+| 26.1.2 | NeoForge `[26.1.2,26.1.3)` | [0.8.2](https://www.curseforge.com/minecraft/mc-mods/mariculture-reborn/files/9866677) | Patchouli 26.1-94+, Fundamentum 1.37.0+, Curios 15.0.0+ |
+| 1.21.1 | NeoForge `[21.1,21.2)` | [0.8.2](https://www.curseforge.com/minecraft/mc-mods/mariculture-reborn/files/9866676) | Patchouli 1.21.1-92+, Fundamentum 1.37.0+, Curios 9.5+ |
+| 1.20.1 | Forge 47+ | [0.8.2](https://www.curseforge.com/minecraft/mc-mods/mariculture-reborn/files/9866673) | Patchouli 1.20.1-84+, Fundamentum 1.37.0+, Curios 5.14+ |
+
+## Changes in 0.8.2
+
+Fishing in acid, soda water or lava with Alex’s Caves installed no longer crashes the server. Blink respects walls and cooldowns. The autohammer accepts experience fluids from other mods, and 26.x tank gauges display the correct fluid.
+
+## Mod integrations
+
+The following integrations were documented for the five 0.8.0 editions.
 
 | Minecraft | Loader | Patchouli | CraftTweaker | KubeJS | Datapack tweaks |
 |---|---|---|---|---|---|

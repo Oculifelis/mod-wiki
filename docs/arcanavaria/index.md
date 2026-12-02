@@ -10,11 +10,9 @@ glass pipes that make compound aspects on their own, scythes, a tree boss and fo
 
 It has its own research tab, **Arcana Varia**, which opens with Thaumaturge's Metallurgy research.
 
-**Requires** [Thaumaturge](https://www.curseforge.com/projects/1628024) 1.1.0 or newer (not 1.0.2), on NeoForge 26.1.2. **Optional:** [Fundamentum](../fundamentum/index.md) 1.27.2 or newer
-(the four whips), [JEI](https://www.curseforge.com/projects/238222) (info pages for lab blocks, journals, blueprints and the Amber Heart), and about 50 mods whose blocks give towers new palettes, plus 7 dimension mods that get labs of their
-own ([Towers and labs](towers-and-labs.md#other-mods)).
+Arcana Varia 0.8.2 requires [Thaumaturge](https://www.curseforge.com/projects/1628024) 1.1.0+ and [Fundamentum](../fundamentum/index.md) 1.27.2+ on NeoForge 26.1.2. [JEI](https://www.curseforge.com/projects/238222) adds information pages. Other mods supply [tower palettes and lab dimensions](towers-and-labs.md#other-mods).
 
-**Versions:** 0.8.0 for NeoForge 26.1.2. See [Versions](versions.md) and the [CurseForge project](https://www.curseforge.com/projects/1791046).
+**Versions:** 0.8.2 for NeoForge 26.1.2. See [Versions](versions.md) and the [CurseForge project](https://www.curseforge.com/projects/1791046).
 
 ## What's in it
 
@@ -26,14 +24,14 @@ own ([Towers and labs](towers-and-labs.md#other-mods)).
 | | **[The Alembic Lattice](thaumaturgy.md#the-alembic-lattice)** | glass pipes that carry essentia and make compounds |
 | ![Void Scythe](img/void_scythe.png){ .mc-icon } | **[Scythes](weapons.md#scythes)** | three scythes and four enchantments |
 | ![Heartseed](img/heartseed.png){ .mc-icon } | **[The Greatwood Warden](weapons.md#the-greatwood-warden)** | a tree boss and its Amber Heart |
-| ![Elemental Whip](img/elemental_whip.png){ .mc-icon } | **[Whips](weapons.md#whips)** | four whips, with Fundamentum |
+| ![Elemental Whip](img/elemental_whip.png){ .mc-icon } | **[Whips](weapons.md#whips)** | four whips using Fundamentum’s cord system |
 | | **[For pack makers](towers-and-labs.md#for-pack-makers)** | lab bosses, traits and Thurible effects as datapack files |
 
 ![A Wizard Tower](img/shots/tower-outside.jpg)
 
 ## Built on Fundamentum
 
-The [four whips](weapons.md#whips) use Fundamentum's cord system. Their reach spans 5 to 6 blocks. Their recipes and research appear with Fundamentum installed. The released 0.8.0 jar also contains four scythe tuning files: Thaumium (7 damage), Void (8), Elemental (8.5) and Exanimator's Edge (5.5), all with reach 4.
+The [four whips](weapons.md#whips) use Fundamentum's cord system. Their reach spans 5 to 6 blocks. The released 0.8.0 jar also contains four scythe tuning files: Thaumium (7 damage), Void (8), Elemental (8.5) and Exanimator's Edge (5.5), all with reach 4.
 
 | Override | Path | Format |
 |---|---|---|

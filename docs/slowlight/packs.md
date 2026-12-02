@@ -37,8 +37,24 @@ The parts of `condition`:
 | `light` | dark | Requires a dark kiln location. |
 | `dimension` | a dimension id, such as `minecraft:the_nether` | see below |
 
+For mead that ages only outdoors at night, use this complete recipe.
+
 ```json
-"condition": { "sky": "open", "time": "night" }
+{
+  "type": "slowlight:ageing",
+  "ingredient": {
+    "item": "minecraft:honey_bottle"
+  },
+  "result": {
+    "id": "slowlight:mead",
+    "count": 1
+  },
+  "days": 2,
+  "condition": {
+    "sky": "open",
+    "time": "night"
+  }
+}
 ```
 
 `dimension` works differently from the rest: a recipe that names one only exists in that dimension, and there it comes

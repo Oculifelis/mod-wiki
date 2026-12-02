@@ -12,19 +12,19 @@ brews and info pages.
 
 **Optional:** [Boss Checklist](https://www.curseforge.com/projects/1355708) for tracking bosses.
 
-| Minecraft | Loader | Flora Ferox | Fundamentum |
+| Minecraft | Loader | Public build | Required mods |
 |---|---|---|---|
-| 26.1.2 | NeoForge | 1.20.0 | 1.28.0 or newer |
-| 26.2 | NeoForge | 1.20.0 | 1.28.0 or newer |
-| 26.3 | NeoForge | 1.20.0 | 1.28.0 or newer |
-| 1.21.1 | NeoForge | 1.20.0 | 1.28.0 or newer |
-| 1.20.1 | Forge | 1.20.0 | 1.28.0 or newer |
+| 26.3 | NeoForge 26.1.2.71+ | [1.23.0](https://www.curseforge.com/minecraft/mc-mods/flora-ferox/files/9788005) | Fundamentum 2.0.0+, Curios 15.0.0+ |
+| 26.2 | NeoForge 26.1.2.71+ | [1.23.0](https://www.curseforge.com/minecraft/mc-mods/flora-ferox/files/9787999) | Fundamentum 2.0.0+, Curios 15.0.0+ |
+| 26.1.2 | NeoForge 26.1.2.71+ | [1.23.0](https://www.curseforge.com/minecraft/mc-mods/flora-ferox/files/9788016) | Fundamentum 2.0.0+, Curios 15.0.0+ |
+| 1.21.1 | NeoForge 21.1.259+ | [1.23.0](https://www.curseforge.com/minecraft/mc-mods/flora-ferox/files/9788014) | Fundamentum 2.0.0+, Curios 9.0.0+ |
+| 1.20.1 | Forge 47+ | [1.23.0](https://www.curseforge.com/minecraft/mc-mods/flora-ferox/files/9788009) | Fundamentum 2.0.0+, Curios 5.0.0+ |
 
 In 1.20.0, the seed guns fire glowing seeds again, there are four throwables, and the wings leave a trail of leaves, embers or frost. In 1.19.0, the Briar King and Crimson Behemoth take on different appearances by biome, and the Thorn Matriarch has a new body. See [Boss appearances](bestiary.md#boss-appearances).
 
 [CurseForge project](https://www.curseforge.com/projects/1788773)
 
-This guide covers the built **1.20.0** jars submitted November 12. They are held for release; the current public downloads are **1.19.0**.
+[Flora Ferox downloads](https://www.curseforge.com/projects/1788773/files) are available for all five targets above.
 
 ## The four families
 
@@ -138,3 +138,53 @@ By Oculifelis: code, design and art. Inspired by Violent Verdure, the Terraria m
 | TriQue06 | Mythic Upgrades | MIT | the base of the armour |
 
 **Licence:** LGPL-3.0-or-later. Third-party art keeps the terms above.
+
+## Grotto lairs and block effects
+
+The 1.23.0 Field Guide lists mob health and drops. Pack makers can also change the three grotto lairs and four block-effect definitions shipped on NeoForge 26.1.2. Put an override at the same path as the original file.
+
+### Bloomback’s lair
+
+`data/floraferox/fundamentum/grotto_lairs/bloomback.json`
+
+```json
+{
+  "boss": "floraferox:bloomback",
+  "biome": "floraferox:flower_grotto",
+  "offering": "floraferox:blossom_offering",
+  "regrow_ticks": 72000,
+  "needs_offering": true,
+  "enraged_phases": [
+    "enraged"
+  ],
+  "enraged_speed": 0.25,
+  "enraged_damage": 0.3
+}
+```
+
+| Field | Meaning |
+|---|---|
+| `boss`, `biome` | Entity and biome for the lair. |
+| `needs_offering`, `offering` | Whether an offering is required and which item to bring. |
+| `regrow_ticks` | Regrowth delay in game ticks. |
+| `enraged_phases`, `enraged_speed`, `enraged_damage` | Phase names and the associated speed and damage tuning. |
+
+### Bog Reed
+
+`data/floraferox/fundamentum/grotto_effects/bog_reed.json`
+
+```json
+{
+  "block": "floraferox:bog_reed",
+  "effects": [
+    {
+      "effect": "minecraft:slowness",
+      "duration": 60,
+      "amplifier": 1
+    }
+  ],
+  "every": 20
+}
+```
+
+The `block` selects the plant. Each entry in `effects` gives a status effect, a duration in ticks and a zero-based amplifier. `every` sets the interval in ticks. The Bog Reed applies Slowness II for 60 ticks at 20-tick intervals.

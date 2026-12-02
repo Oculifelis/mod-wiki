@@ -1,5 +1,7 @@
 # Electro Magic Contraptions
 
+![Electro Magic Contraptions logo](../assets/electromagiccontraptions-logo.png){ width="128" align=right }
+
 Electro Magic Contraptions is a Thaumaturge port of [Electro-Magic Tools](https://www.curseforge.com/projects/236669) by Tombenpotter and TehNut. It adds electric tools and armour, essentia generators and solar panels. Its power is Forge Energy, so it works with other Forge Energy mods.
 
 **Requires [Thaumaturge](https://www.curseforge.com/projects/1628024) 1.1.0 or newer.**

@@ -74,6 +74,6 @@ The weapons are registered as GregTech tool types, so their ids are in GT's name
     | `quarterstaff` | 3 | 1.5 | 1.4 | `hPf` / `RRR` / `·P·` |
     | `scythe` | 5 | 1 | 1 | `PPP` / `hRf` / `R··` |
 
-## Credits and license
+## Credits and licence
 
 By Oculifelis, MIT. The idea comes from trinsdar's original GT Spartan for GregTech Reimagined (1.18.2), but none of its code or art is used. The weapons use Spartan Weaponry's own models by ObliviousSpartan.
