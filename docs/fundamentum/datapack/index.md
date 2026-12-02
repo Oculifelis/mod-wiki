@@ -45,3 +45,7 @@ example, Ostentum's pig saddle is `data/ostentum/fundamentum/mounts/pig.json`. T
 
 Dodge styles, dodge gear and weight rules are the exception. A later file with the same id replaces the earlier one
 whole, so it holds every field it keeps.
+
+## Flails
+
+[Flail kinds and materials](weapon-tuning.md#flail-kinds-and-materials) control chain geometry, motion and contact effects.

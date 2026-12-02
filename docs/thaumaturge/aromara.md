@@ -1,5 +1,7 @@
 # Thaumaturgic Aromara
 
+![Thaumaturgic Aromara logo](../assets/aromara-logo.png){ width="128" align=right }
+
 Thaumaturgic Aromara is a port of Aromara - Thaumic Perfumery by kodesque to Thaumaturge on NeoForge 1.21.1 and 26.1.2. Press plants into scents, burn them in an Arcane Brazier to spread vapors that help or hurt what stands nearby, and melt flesh into oils in a Candle Vat to imbue tools and armor.
 
 ## What packs can change
@@ -61,14 +63,18 @@ The Servoscrivener needs a brain and an ender pearl thrown into a lesser cultist
 
 ## Versions and requirements
 
-Requires [Thaumaturge](https://www.curseforge.com/projects/1628024) 1.1.0 or newer. JEI is optional. The documented build is 0.6.1.
+Requires [Thaumaturge](https://www.curseforge.com/projects/1628024) 1.1.0 or newer. JEI is optional. The public build is 0.7.1.
 
-| Minecraft | Loader |
-|---|---|
-| 1.21.1 | NeoForge 21.1.0 or newer |
-| 26.1.2 | NeoForge 26.1.2.71 or newer |
+| Minecraft | Loader | Public build | Required mods |
+|---|---|---|---|
+| 26.1.2 | NeoForge 26.1.2.71+ | [0.7.1](https://www.curseforge.com/minecraft/mc-mods/thaumaturgic-aromara/files/9965309) | Thaumaturge 1.1.0+ |
+| 1.21.1 | NeoForge 21.1.0+ | [0.7.1](https://www.curseforge.com/minecraft/mc-mods/thaumaturgic-aromara/files/9965308) | Thaumaturge 1.1.0+ |
 
 [CurseForge project](https://www.curseforge.com/minecraft/mc-mods/thaumaturgic-aromara) · [Other Thaumaturge addons](index.md)
+
+## Workshop fixes in 0.7.1
+
+Automation keeps fuel in the Brazier Cart. JEI reads brazier fuels from the pack’s fuel tag. On 1.21.1 the Pressing Stone, Arcane Brazier, Candle Vat and Servoscrivener are visible in the world.
 
 ## Credits and licence
 

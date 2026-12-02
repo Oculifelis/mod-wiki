@@ -1,5 +1,7 @@
 # Complicated Career Bees
 
+![Complicated Career Bees logo](../assets/complicated-career-bees-logo.png){ width="128" align=right }
+
 Complicated Career Bees adds bees with jobs to Complicated Bees. Miners, doctors, police, smelters and a clockwork bee each work the area around their hive, and a Bee-Bee Gun sends swarms at a single target. It adds frames and honey ingots too.
 
 ## What packs can change
@@ -89,16 +91,20 @@ Every item and bee effect can be turned off in the server config. Other values i
 
 ## Versions and requirements
 
-Requires [Complicated Bees Unofficial](../complicatedbees/index.md) and JEI is optional. The documented build is 2.1.0.
+Use the original [Complicated Bees](https://www.curseforge.com/projects/1100137) on 1.20.1 and 1.21.1, and [Complicated Bees Unofficial](../complicatedbees/index.md) on 26.x. JEI is optional.
 
-| Minecraft | Loader | Complicated Bees |
-|---|---|---|
-| 1.20.1 | Forge 47 or newer | 1.20.1-3.4.6 or newer |
-| 1.21.1 | NeoForge 21.1.0 or newer | 1.21.1-3.6.2 or newer |
-| 26.1.2 | NeoForge 26.1.2.71 or newer | 3.6.2+26.1.2-port.6 or newer |
-| 26.2 | NeoForge 26.2.0.57 or newer | 3.6.2+26.2-port.6 or newer |
+| Minecraft | Loader | Public build | Required mods |
+|---|---|---|---|
+| 26.2 | NeoForge 26.2.0.57+ | [2.1.1](https://www.curseforge.com/minecraft/mc-mods/complicated-career-bees/files/9962070) | Complicated Bees 3.6.2+26.2-port.6+ |
+| 26.1.2 | NeoForge 26.1.2.71+ | [2.1.1](https://www.curseforge.com/minecraft/mc-mods/complicated-career-bees/files/9962074) | Complicated Bees 3.6.2+26.1.2-port.6+ |
+| 1.21.1 | NeoForge 21.1.0+ | [2.1.1](https://www.curseforge.com/minecraft/mc-mods/complicated-career-bees/files/9962073) | Complicated Bees 1.21.1-3.6.2+ |
+| 1.20.1 | Forge 47+ | [2.1.1](https://www.curseforge.com/minecraft/mc-mods/complicated-career-bees/files/9962072) | Complicated Bees 1.20.1-3.4.6+ |
 
 [CurseForge project](https://www.curseforge.com/minecraft/mc-mods/complicated-career-bees) · [Complicated Bees](index.md)
+
+## Hive jobs in 2.1.1
+
+Sneak-use a pure Student drone on a hive to flag problems, or a pure Yente princess to pick breeding pairs. A Clockwork bee can wind a Clockwork Spring to power Create machines.
 
 ## Credits and licence
 

@@ -3,7 +3,7 @@
 ![Rotaflux logo](../assets/rotaflux_logo.png){ width="128" align=right }
 
 One [Create](https://www.curseforge.com/projects/328085) block that turns shaft rotation into FE for any block that
-takes FE: machines, batteries, cables, from any mod. The documented **0.2.0** build requires Create; [Complicated Bees](https://www.curseforge.com/projects/1100137) is optional. Its switch can make those machines accept only rotation and mana.
+takes FE: machines, batteries, cables, from any mod. The public **0.2.1** build requires Create; [Complicated Bees](https://www.curseforge.com/projects/1100137) is optional. Its switch can make those machines accept only rotation and mana.
 Its sister mod is [Manaflux](manacomb.md), for Botania mana; the two work side by side.
 
 ## Blocks
@@ -34,6 +34,6 @@ Every rate is in the data map `data/rotaflux/data_maps/block/kinetic_dynamo.json
 | [Jade](https://www.curseforge.com/projects/324717) | Shows a line on a Complicated Bees machine when outside FE is off. |
 | [JEI](https://www.curseforge.com/projects/238222) | An info page on the [Kinetic Dynamo](#kinetic-dynamo). |
 
-**Documented build:** 0.2.0, NeoForge 1.21.1 (21.1.229 or newer). This version uses the mod id `rotaflux`; earlier releases used `apiflux`. [On CurseForge](https://www.curseforge.com/projects/1793756).
+**Public build:** 0.2.1, NeoForge 1.21.1 (21.1.229 or newer). This version uses the mod id `rotaflux`; earlier releases used `apiflux`. [On CurseForge](https://www.curseforge.com/projects/1793756).
 
 **Licence:** MIT.

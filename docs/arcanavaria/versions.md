@@ -1,11 +1,10 @@
 # Versions
 
-Arcana Varia is made for **NeoForge 26.1.2** with **Thaumaturge 1.1.0** or newer. The whips also need
-**Fundamentum 1.27.2** or newer.
+Arcana Varia runs on NeoForge 26.1.2. Install both required mods before loading a world.
 
-| Minecraft | Loader | Latest release |
-|---|---|---|
-| 26.1.2 | NeoForge 26.1.2.122 or newer | 0.8.0 |
+| Minecraft | Loader | Public build | Required mods |
+|---|---|---|---|
+| 26.1.2 | NeoForge 26.1.2.71+ | [0.8.2](https://www.curseforge.com/minecraft/mc-mods/arcana-varia/files/9746288) | Thaumaturge 1.1.0+, Fundamentum 1.27.2+ |
 
 ## Changelog
 

@@ -1,5 +1,7 @@
 # ThaumJS
 
+![ThaumJS logo](../assets/thaumjs-logo.png){ width="128" align=right }
+
 ThaumJS is an addon for [Thaumaturge](https://www.curseforge.com/projects/1628024) that adds [KubeJS](https://www.curseforge.com/projects/238086) support. Server scripts can add recipes, set aspects, add Infernal Furnace bonuses and write research, so a pack can tune Thaumaturge without writing JSON by hand.
 
 It requires Thaumaturge 1.1.0 or newer and KubeJS 8. It adds no items or blocks, so it is only needed where scripts use it.
@@ -7,6 +9,8 @@ It requires Thaumaturge 1.1.0 or newer and KubeJS 8. It adds no items or blocks,
 | Minecraft | Loader | ThaumJS |
 |---|---|---|
 | 26.1.2 | NeoForge 26.1.2.122 or newer | 0.1.0 |
+
+CurseForge listed no public files for this project on December 2, 2026. The table describes the documented build.
 
 [CurseForge project](https://www.curseforge.com/projects/1811724)
 

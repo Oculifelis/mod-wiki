@@ -1,5 +1,7 @@
 # Tainted Thaumaturgy
 
+![Tainted Thaumaturgy logo](../assets/taintedmagic-logo.png){ width="128" align=right }
+
 Tainted Thaumaturgy brings the mechanics of Tainted Magic to Thaumaturge on NeoForge 26.1.2. It adds a research tab behind Thaumaturge's eldritch research, shadowmetal and the warpwood tree, Shadow Fortress and Void Fortress armor, new wand caps, spell effects, katanas and the Thaumic Disassembler.
 
 It is a clean reimplementation, so no code, textures or text come from the original.

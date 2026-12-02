@@ -86,8 +86,9 @@ Each has a matching `removeRecipe` (or `removeFuel`). Vat times are in vat steps
 `fishing_speed_multiplier` in the [config](config.md#fishery) (default 50) is how many ticks a Mariculture hook takes
 off its wait for a bite every tick, in water and in Nether lava. A datapack can override it and speed up single rods:
 
+`data/<namespace>/mariculture/fishing_speed/<name>.json`
+
 ```json
-// data/<namespace>/mariculture/fishing_speed/<name>.json
 {"speed_multiplier": 20, "rods": {"mariculture:titanium_fishing_rod": 10}}
 ```
 

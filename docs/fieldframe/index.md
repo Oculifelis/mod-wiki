@@ -8,8 +8,7 @@ Fieldframe is a tech mod where you build each machine yourself. You place a chas
 sides, and those six modules are the machine. A Heater, a Crusher and an Item Port make an ore line. Swap the Heater for
 a Fuel Engine and it's something else.
 
-There are no pipes, cables or wireless links. A machine works with what's inside it and the blocks it touches, so a
-factory is just machines standing next to each other.
+Adjacent machines exchange resources through modules. A Field Coil also supplies nearby Field Receivers with power.
 
 ![An ore line, a generator and a steam loop, three modules each](img/machines.png)
 
@@ -18,7 +17,7 @@ factory is just machines standing next to each other.
 
 Fieldframe is data-driven. Engine fuels, heat sources, electrode metals, treadmill mobs, fluid armor effects, Exchanger ranges, the Tag Unifier's mod order and every recipe are datapack files. [For pack makers](pack-makers.md) lists them.
 
-Version 0.3.9 is out for NeoForge 26.3, 26.2, 26.1.2 and 1.21.1, and Forge 1.20.1. See [Versions](versions.md) and the [CurseForge project](https://www.curseforge.com/projects/1794634).
+Version 0.4.1 is out for NeoForge 26.3, 26.2, 26.1.2 and 1.21.1, and Forge 1.20.1. See [Versions](versions.md) and the [CurseForge project](https://www.curseforge.com/projects/1794634).
 
 ## What's in it
 
@@ -47,7 +46,6 @@ Fieldframe requires [Fundamentum](https://www.curseforge.com/projects/1765941) 1
 | Graviton Hook | <code>data/fieldframe/fundamentum/hooks/graviton_hook.json</code> | [Hooks](../fundamentum/datapack/hooks.md) |
 | Arc Whip and Tesla Whip | <code>data/fieldframe/fundamentum/whips/{arc_whip,tesla_whip}.json</code> | [Whips](../fundamentum/datapack/whips.md) |
 
-
 ## The manual
 
 Optional Ponder support adds animated machine guides on 1.20.1, 1.21.1 and 26.1.2.
@@ -63,7 +61,6 @@ By **Oculifelis**. Inspired by Emasher's Engineer's Toolbox, with none of its co
 FLORA textures, the Painterly item templates and the NeoVitae armor art are credited in `CREDITS.md` in the jar.
 
 **Licence:** LGPL-3.0-or-later. Third-party art keeps the terms in the jar credits.
-
 
 ## Compatibility
 

@@ -2,7 +2,7 @@
 
 ![Spartan Compat logo](../assets/spartancompat_logo.png){ width="128" align=right }
 
-Spartan Compat adds all 24 Spartan Weaponry weapon types in the metals and gems of other mods. Version 1.5.0 has 71 materials from 30 mods on NeoForge 1.21.1, and 53 materials from 22 mods on Forge 1.20.1.
+Spartan Compat adds all 24 Spartan Weaponry weapon types in the metals and gems of other mods. On version 1.5.0 the catalogue had 71 materials from 30 mods on NeoForge 1.21.1, and 53 materials from 22 mods on Forge 1.20.1.
 
 It is data-driven. Traits, repair items and recipes are datapack tags and JSON (`spartan_compat:materials/<name>` weapon-trait tags, `spartan_compat:repair/<name>` item tags), so a datapack can change any of them. Trait numbers (chances, damage, effect lengths) can also be set by datapack files in `data/<namespace>/spartan_compat/traits/`. Every key is listed under For pack makers below. Materials can be turned off or retuned in `config/spartan_compat/materials.json`.
 
@@ -13,6 +13,15 @@ Most are crafted like the iron versions. The late Cataclysm metals are smithed u
 ![Longswords in the first 63 materials](img/spartancompat_longswords.png)
 
 ## Versions and requirements
+
+| Minecraft | Loader | Public build | Required mods |
+|---|---|---|---|
+| 26.3 | NeoForge 26.3.0.76+ | [1.6.0](https://www.curseforge.com/minecraft/mc-mods/spartan-compat/files/9821706) | Spartan Weaponry Unofficial 1.0.8+ |
+| 26.1.2 | NeoForge 26.1.2.71+ | [1.7.0](https://www.curseforge.com/minecraft/mc-mods/spartan-compat/files/9949426) | Spartan Weaponry Unofficial 1.0.8+ |
+| 1.21.1 | NeoForge 21.1.229+ | [1.7.0](https://www.curseforge.com/minecraft/mc-mods/spartan-compat/files/9949424) | Spartan Weaponry Unofficial 1.2.3+ |
+| 1.20.1 | Forge 47.4+ | [1.7.0](https://www.curseforge.com/minecraft/mc-mods/spartan-compat/files/9949421) | Spartan Weaponry `[3.2.1,3.3)` |
+
+### Material counts in 1.5.0
 
 | Minecraft | Loader | Version | Materials | Required weapon mod |
 |---|---|---|---|---|
@@ -157,6 +166,6 @@ Trait numbers can be changed with a datapack file in `data/<namespace>/spartan_c
     | `echo_strike_fraction` (1.21.1 only) | 0.4 | 0 to 1 |
     | `void_edge_bonus` (1.21.1 only) | 0.5 | 0 to 1,000,000 |
 
-## Credits and license
+## Credits and licence
 
 By Oculifelis. The code is MIT. The Twilight Forest, Cataclysm, Aquaculture and Caverns & Chasms textures and the Cataclysm effect icons come from the earlier Spartan add-ons by KreloX, Cephelo and denispionicul (MIT). The rest are Spartan Weaponry's own sprites by ObliviousSpartan, recolored (Apache-2.0).

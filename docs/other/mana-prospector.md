@@ -4,7 +4,9 @@
 
 Mana Prospector adds two ore prospectors for packs that have both GregTech and Botania. They open GregTech's own prospecting map, the same screen as the GT prospector, but they run on Botania mana instead of EU. There are no batteries to charge, and a full mana tablet holds 250 manasteel scans.
 
-Recipes are datapack JSON, and the scan radius and mana cost of each prospector are in the server config.
+On 1.7.10 install the GT5U edition with GregTech 5 Unofficial and Botania. On 1.12.2 install the GTCEu edition with GregTech CEu and Botania. Both support mana-powered ore and underground fluid surveys.
+
+On modern Minecraft, recipes are datapack JSON, and the scan radius and mana cost of each prospector are in the server config.
 
 ![The manasteel and terrasteel prospectors](img/manaprospector_prospectors.png)
 
@@ -21,10 +23,12 @@ The manasteel one is crafted from manasteel ingots, a mana pearl, an LV circuit,
 
 ## Versions and requirements
 
-| Minecraft | Loader | Version | Needs |
+| Minecraft | Loader | Public build | Required mods |
 |---|---|---|---|
-| 1.20.1 | Forge | 0.1.1 | [GregTech CEu Modern](https://www.curseforge.com/projects/890405) 7.5.2 or newer 7.5 releases, [Botania](https://www.curseforge.com/projects/225643) |
-| 1.21.1 | NeoForge | 0.1.0 | [GregTech CEu Modern](https://www.curseforge.com/projects/890405) 7.0.2 or newer, [Botania](https://www.curseforge.com/projects/225643) 1.21.1 |
+| 1.21.1 | NeoForge 21.1.229+ | [0.2.0](https://www.curseforge.com/minecraft/mc-mods/mana-prospector/files/9852379) | GregTech CEu Modern `[7.0.2,8)`, Botania 450+ |
+| 1.20.1 | Forge 47.4+ | [0.2.0](https://www.curseforge.com/minecraft/mc-mods/mana-prospector/files/9852376) | GregTech CEu Modern `[7.5.2,7.6)`, Botania 1.20.1-450+ |
+| 1.12.2 | Forge | [0.2.0](https://www.curseforge.com/minecraft/mc-mods/mana-prospector/files/9852374) | GregTech CEu, Botania |
+| 1.7.10 | Forge | [0.2.0](https://www.curseforge.com/minecraft/mc-mods/mana-prospector/files/9852372) | GregTech 5 Unofficial, Botania |
 
 [CurseForge project](https://www.curseforge.com/projects/1804192)
 
@@ -39,6 +43,6 @@ The scan radius and mana cost of both prospectors are in the server config, mana
 | `terrasteel.radius` | 4 | 1-8 | Chunks scanned out from the player's chunk (9x9 map). |
 | `terrasteel.manaPerScan` | 8000 | 0-1,000,000 | Mana drawn each time the map opens. |
 
-## Credits and license
+## Credits and licence
 
 By Oculifelis, MIT. The item textures are GregTech's portable scanner recolored to Botania's metals (LGPL-3.0, from GregTech CEu Modern).

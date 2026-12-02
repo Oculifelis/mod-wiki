@@ -1,6 +1,10 @@
 # Slimy Circuits
 
+![Slimy Circuits logo](../assets/slimy-circuits-logo.png){ width="128" align=right }
+
 This mod puts redstone wiring on the surface of any solid block. Paste, sticky repeaters, sticky comparators and a set of logic parts go on floors, walls and ceilings, with no collision box and no room taken up in the block space.
+
+Slimy Circuits 1.2.3 requires [Fundamentum](../fundamentum/index.md) 1.30.0+ on every target.
 
 Recipes, recipe advancements and the guide book are datapack JSON, so packs and scripts can change them.
 
@@ -46,14 +50,18 @@ Right clicking a circuit that holds one surface with a slab covers that surface.
 
 ## Versions and requirements
 
-| Minecraft | Loader | Version | Needs |
+| Minecraft | Loader | Public build | Required mods |
 |---|---|---|---|
-| 1.20.1 | Forge | 1.2.0 | [Patchouli](https://www.curseforge.com/projects/306770) |
-| 1.21.1 | NeoForge | 1.2.0 | [Patchouli](https://www.curseforge.com/projects/306770) |
-| 26.1.2 | NeoForge | 1.2.0 | [Patchouli](https://www.curseforge.com/projects/306770) |
-| 26.2 | NeoForge | 1.2.0 | [Patchouli](https://www.curseforge.com/projects/306770) |
-| 26.3 | NeoForge | 1.2.0 | Patchouli optional |
+| 26.3 | NeoForge 26.3.0.76+ | [1.2.3](https://www.curseforge.com/minecraft/mc-mods/slimy-circuits/files/9809965) | Fundamentum 1.30.0+ |
+| 26.2 | NeoForge 26.2.0.57+ | [1.2.3](https://www.curseforge.com/minecraft/mc-mods/slimy-circuits/files/9809962) | Fundamentum 1.30.0+ |
+| 26.1.2 | NeoForge 26.1.2.71+ | [1.2.3](https://www.curseforge.com/minecraft/mc-mods/slimy-circuits/files/9809974) | Fundamentum 1.30.0+ |
+| 1.21.1 | NeoForge 21.1.259+ | [1.2.3](https://www.curseforge.com/minecraft/mc-mods/slimy-circuits/files/9809971) | Fundamentum 1.30.0+ |
+| 1.20.1 | Forge 47+ | [1.2.3](https://www.curseforge.com/minecraft/mc-mods/slimy-circuits/files/9809968) | Fundamentum 1.30.0+ |
 
 [CurseForge project](https://www.curseforge.com/projects/1812033)
 
 The gate faces are based on the Gates content by se7kn8 (MIT).
+
+## Reading a circuit
+
+Unpowered paste glows slime green and turns red as its signal rises. In 1.2.3 paste wrapped around an edge goes dark again when its power source is removed.

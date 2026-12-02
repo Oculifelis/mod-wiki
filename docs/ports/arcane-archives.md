@@ -1,5 +1,7 @@
 # Arcane Archives Unsealed
 
+![Arcane Archives Unsealed logo](../assets/arcane-archives-logo.png){ width="128" align=right }
+
 An unofficial port of Arcane Archives Legacy by AranaiRa, Noobanidus, Lirelent and Lenyeto to Forge 1.20.1, NeoForge 1.21.1, 26.1.2, 26.2 and 26.3. It is based on the 0.2.2-beta Legacy version. It is not made or supported by the original authors, so report port problems to Oculifelis.
 
 Arcane Archives adds storage built on Radiant Quartz. Radiant Resonators grow the quartz. A Gemcutter's Table cuts it into storage parts. Worlds from 1.12.2 do not convert.

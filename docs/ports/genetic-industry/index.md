@@ -8,10 +8,10 @@ The source code is on GitHub at [Complicated-Bees-Genetic-Industry](https://gith
 
 **Requires** [Complicated Bees Unofficial](../../complicatedbees/index.md) 3.6.2 for your Minecraft version. The port was built against port.5. **Optional:** [JEI](https://www.curseforge.com/projects/238222) shows the machine recipes and template crafting. [Jade](https://www.curseforge.com/projects/324717) is also optional. Neither is bundled.
 
-| Minecraft | Loader | Genetic Industry |
-|---|---|---|
-| 26.1.2 | NeoForge 26.1.2.122 or newer | 1.0.0+26.1.2-port.3 |
-| 26.2 | NeoForge 26.2.0.93 or newer | 1.0.0+26.2-port.3 |
+| Minecraft | Loader | Public build | Required mods |
+|---|---|---|---|
+| 26.2 | NeoForge 26.2.0.93+ | [1.0.0-port.3](https://www.curseforge.com/minecraft/mc-mods/genetic-industry-unofficial/files/9533651) | Complicated Bees 3.6.2+ |
+| 26.1.2 | NeoForge 26.1.2.122+ | [1.0.0-port.3](https://www.curseforge.com/minecraft/mc-mods/genetic-industry-unofficial/files/9533649) | Complicated Bees 3.6.2+ |
 
 [CurseForge project](https://www.curseforge.com/projects/1795173)
 

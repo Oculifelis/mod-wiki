@@ -181,3 +181,7 @@ The Clockwork Labyrinth’s gates change on a redstone clock started with a butt
 The wonders have their own loot, spawners and structure locations. Six deep dungeons stack different kinds into separate levels. Buried dungeons get marked surface entrances in three designs, chosen by the world seed; gatehouses and shrines also get three designs.
 
 Trap corridors, ambush rooms and guard rooms add more encounters, with suitable modded monsters used when installed. Structure details include connected panes, bars, fences, walls and stairs, complete doors and beds, supported wall fixtures and foundations reaching solid ground. Citadel spacing is 72 with separation 30.
+
+## Changes in 1.2.2
+
+Deep dungeons, castle crypts and buried wonders now keep water and lava outside. Repaired stairs, ladders and walkways make previously blocked rooms reachable.

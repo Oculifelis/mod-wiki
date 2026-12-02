@@ -1,12 +1,15 @@
 # Forsaken Magic
 
+![Forsaken Magic logo](../assets/forsakenmagic-logo.png){ width="128" align=right }
+
 Forsaken Magic is a Thaumaturge port of [Forbidden Magic](https://www.curseforge.com/projects/224237) by Spiteful_Fox. It adds vice aspects and shards, dark enchantments, the Wrath Cage and morphic tools.
 
-**Requires [Thaumaturge](https://www.curseforge.com/projects/1628024) 1.1.0 or newer.**
+Requires [Thaumaturge](https://www.curseforge.com/projects/1628024) 1.1.0+ and [Curios](https://www.curseforge.com/projects/309927) at the minimum for your target below.
 
-| Minecraft | Loader | Documented build |
-|---|---|---|
-| 26.1.2 | NeoForge 26.1.2.122 or newer | 0.13.0 |
+| Minecraft | Loader | Public build | Required mods |
+|---|---|---|---|
+| 26.1.2 | NeoForge 26.1.2.71+ | [0.15.0](https://www.curseforge.com/minecraft/mc-mods/forsaken-magic/files/9964332) | Thaumaturge 1.1.0+, Curios 15+ |
+| 1.21.1 | NeoForge 21.1.0+ | [0.15.0](https://www.curseforge.com/minecraft/mc-mods/forsaken-magic/files/9964330) | Thaumaturge 1.1.0+, Curios 9+ |
 
 [CurseForge project](https://www.curseforge.com/projects/1802941) · [Other Thaumaturge addons](index.md)
 
@@ -49,6 +52,10 @@ Six more load only with another mod installed.
 ## Optional mods and limits
 
 Neo Vitae adds Bloody Scrivener's Tools, the Rapier of the Strix, the Eldritch Blood Orb and a sanity ritual. Twenty other mods, such as Occultism and Witchery, add wand cores, caps, aspects and Occultism rituals. [JEI](https://www.curseforge.com/projects/238222) shows a Wrath Cage category.
+
+## Vice crystals
+
+In 0.15.0 vice drops and trades use Thaumaturge crystals. Existing shards still work and can be crafted into crystals one for one. Repair morphic tools on an anvil with Invidia essentia crystals.
 
 ## Credits and licence
 

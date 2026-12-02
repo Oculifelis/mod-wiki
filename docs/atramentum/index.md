@@ -9,11 +9,12 @@ Codex, and they make a spell. Strike plus Undead gives up to 6 extra melee damag
 **Requires** [Fundamentum](../fundamentum/index.md), [Curios](https://www.curseforge.com/projects/309927),
 [JEI](https://www.curseforge.com/projects/238222) and [Jade](https://www.curseforge.com/projects/324717).
 
-| Minecraft | Loader | Atramentum | Fundamentum |
+| Minecraft | Loader | Documented build | Required mods |
 |---|---|---|---|
-| 26.1.2 | NeoForge | 0.5.0 | 2.0.0 or newer |
+| 26.1.2 | NeoForge | 0.6.0 | Fundamentum 2.0.0+, Curios 15.0.0+, JEI 29+, Jade 26.1+ |
+| 26.2 | NeoForge | 0.6.0 | Fundamentum 2.0.0+, Curios 16.0.0+, JEI 30+, Jade 26.2+ |
 
-This guide covers the built **0.5.0** jar. It is not released yet.
+Build 0.6.0 was uploaded for the targets above. The public file list was empty on December 2, 2026. Thaumaturge adds aspects to the items, including the Codex and Reading Glass. [November 24 update](../weekly/2026-11-24.md).
 
 ![Ink runes on blocks seen through the Reading Glass](img/runes-dusk-90.jpg)
 
