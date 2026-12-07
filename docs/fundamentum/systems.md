@@ -2,6 +2,18 @@
 
 These systems are available in Fundamentum 2.1.0. They let a pack or an addon supply the content while the library handles the shared behavior.
 
+## Added in 2.5.0
+
+| System | What a pack or addon can do |
+|---|---|
+| Hiring | Offer faction mobs for hire, with contracts, upkeep costs and loyalty, under <code>data/&lt;namespace&gt;/fundamentum/hire/</code>. Players get an offers screen and an order wheel on J. |
+| Parties | Players form a group with <code>/party</code>. A tracker lists the members under the stat list. |
+| Event rules | Give an effect when a matching event happens, with cooldowns, under <code>data/&lt;namespace&gt;/fundamentum/event_rules/</code>. |
+| Conditional tags | Put items or mobs in a tag only while conditions hold, including dimension and time. |
+| Mod gates | Add <code>needs_mods</code> or <code>unless_mods</code> to any Fundamentum data file. |
+| Flail parts | Give each link and the head of a flail its own model and chain behavior with a <code>parts</code> block. |
+| Hooks from other mods | <code>Hooks.fire(player, defId)</code> fires a hook from outside the hook slot. |
+
 ## Stats and survival
 
 | System | What a pack or addon can do |
