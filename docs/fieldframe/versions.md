@@ -15,7 +15,7 @@ Fieldframe needs [Metallurgy: Recast](../metallurgy/index.md) 1.4.4 or newer (1.
 Adds the Rolling Machine, a module that runs Railcraft Reborn rolling recipes on 1.20.1, 1.21.1 and 26.1.2. Adds the
 Bundled Port on 1.20.1 and 1.21.1, which links a MoreRed or Project Red bundled cable to a chassis. A chassis has 16
 signal channels, one per cable color. Modules also run Occultism crushing, AE2 Inscriber, EvilCraft Blood Infuser,
-Integrated Dynamics squeezer and Growthcraft press and Brew Kettle recipes, and the Centrifuge spins Complicated Bees,
+Integrated Dynamics squeezer and Growthcraft press and Brew Kettle recipes. The Centrifuge spins Complicated Bees,
 Magic Bees and Career Bees combs. The Press has a fluid output tank. Frameworks adds the Alveary, a 3x3x3 bee house for
 Complicated Bees on 1.21.1, 26.1.2 and 26.2.
 
