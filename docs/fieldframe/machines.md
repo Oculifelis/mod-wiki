@@ -2,7 +2,7 @@
 
 ## The chassis
 
-![Chassis](img/chassis.png){ .mc-icon .mc-inline } Every chassis has **three item stores**, **three tanks**, an **RF buffer** and **eight signal channels**, and all six
+![Chassis](img/chassis.png){ .mc-icon .mc-inline } Every chassis has **three item stores**, **three tanks**, an **RF buffer** and **16 signal channels**, and all six
 modules on it share them. That's how a Crusher gets the ore an Item Port pulled in, or a Fuel Engine charges the buffer
 a Power Terminal pays out from.
 
@@ -35,7 +35,7 @@ For frames bigger than that, see [Fieldframe Frameworks](../fieldframe-framework
 ## The Controller Plate
 
 The Controller Plate is a module that runs a small program with states, so a machine can do one thing until something
-changes and then do another. It reads and writes the chassis' eight signal channels.
+changes and then do another. It reads and writes the chassis' 16 signal channels.
 
 A ![Program Card](img/program_card.png){ .mc-icon .mc-inline } **Program Card** copies a program: sneak-use it on a Controller Plate to copy, use it on another to paste, sneak-use
 it in the air to wipe it.

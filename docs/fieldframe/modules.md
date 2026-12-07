@@ -106,7 +106,7 @@ Move items, fluids and power in and out of the chassis. 12 modules.
 
 ## Control
 
-Read and write the eight signal channels. 7 modules.
+Read and write the 16 signal channels. 7 modules.
 
 | Picture | Module | What it does |
 |---|---|---|

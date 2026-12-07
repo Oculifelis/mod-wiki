@@ -40,7 +40,7 @@ Version 0.3.9 is out for NeoForge 26.3, 26.2, 26.1.2 and 1.21.1, and Forge 1.20.
 
 ## Built on Fundamentum
 
-Fieldframe requires [Fundamentum](https://www.curseforge.com/projects/1765941) 1.30.0 or newer, a shared core library, on every version. It adds the Arc Whip, Tesla Whip and Graviton Hook. The hook has a range of 30 blocks, a shoot speed of 2.4 and pull speed of 1.1, with up to three hooks out at once.
+Fieldframe requires [Fundamentum](https://www.curseforge.com/projects/1765941) 2.3.0 or newer, a shared core library, on every version. It adds the Arc Whip, Tesla Whip and Graviton Hook. The hook has a range of 30 blocks, a shoot speed of 2.4 and pull speed of 1.1, with up to three hooks out at once.
 
 | Override | Path | Format |
 |---|---|---|
