@@ -2,15 +2,28 @@
 
 | Minecraft | Loader | Fieldframe | Frameworks package | Transit |
 |---|---|---|---|---|
-| 26.3 | NeoForge 26.3.0.76 or newer | 0.4.0 | 0.1.7 | |
-| 26.2 | NeoForge 26.2.0.57 or newer | 0.4.0 | 0.1.7 | |
-| 26.1.2 | NeoForge 26.1.2.71 or newer | 0.4.0 | 0.1.7 | 0.2.1 |
-| 1.21.1 | NeoForge 21.1.262 or newer | 0.4.0 | 0.1.7 | 0.2.1 |
-| 1.20.1 | Forge 47 or newer | 0.4.0 | 0.1.7 | 0.2.1 |
+| 26.3 | NeoForge 26.3.0.76 or newer | 0.4.3 | 0.1.8 | 0.3.1 |
+| 26.2 | NeoForge 26.2.0.57 or newer | 0.4.3 | 0.1.8 | 0.3.1 |
+| 26.1.2 | NeoForge 26.1.2.71 or newer | 0.4.3 | 0.1.8 | 0.3.1 |
+| 1.21.1 | NeoForge 21.1.262 or newer | 0.4.3 | 0.1.8 | 0.3.1 |
+| 1.20.1 | Forge 47 or newer | 0.4.3 | 0.1.8 | 0.3.1 |
 
-Fieldframe needs [Metallurgy: Recast](../metallurgy/index.md) 1.4.4 or newer (1.4.5 or newer on 26.3) and [Fundamentum](../fundamentum/index.md) 1.30.0 or newer. Transit on 1.21.1 and 1.20.1 needs Fieldframe 0.3.5 or newer. Frameworks 0.1.7 needs Fieldframe 0.3.7 or newer.
+Fieldframe needs [Metallurgy: Recast](../metallurgy/index.md) 1.4.4 or newer (1.4.5 or newer on 26.3) and [Fundamentum](../fundamentum/index.md) 2.3.0 or newer. Frameworks 0.1.8 needs Fieldframe 0.4.2 or newer.
 
-The Frameworks filenames show the package versions above. The mod list reports 0.1.1 for all three of these packages. Transit 0.2.1 on 26.1.2 still reads 0.2.0 in the mod list.
+### Fieldframe 0.4.3 and Frameworks 0.1.8
+
+Adds the Rolling Machine, a module that runs Railcraft Reborn rolling recipes on 1.20.1, 1.21.1 and 26.1.2. Adds the
+Bundled Port on 1.20.1 and 1.21.1, which links a MoreRed or Project Red bundled cable to a chassis. A chassis has 16
+signal channels, one per cable color. Modules also run Occultism crushing, AE2 Inscriber, EvilCraft Blood Infuser,
+Integrated Dynamics squeezer and Growthcraft press and Brew Kettle recipes, and the Centrifuge spins Complicated Bees,
+Magic Bees and Career Bees combs. The Press has a fluid output tank. Frameworks adds the Alveary, a 3x3x3 bee house for
+Complicated Bees on 1.21.1, 26.1.2 and 26.2.
+
+### Fieldframe 0.4.2
+
+Adds Railcraft Reborn support on 1.20.1, 1.21.1 and 26.1.2. The Crusher runs Railcraft rock crusher recipes and the
+Heater runs its blast furnace recipes. A datapack table picks which other mods' machine recipes Fieldframe modules also
+run. Needs Fundamentum 2.3.0 or newer.
 
 ### Frameworks 0.1.7
 

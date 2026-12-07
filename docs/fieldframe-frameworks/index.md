@@ -12,12 +12,12 @@ and drive it, the same way they drive a single chassis. Still no pipes and no ca
 
 ![Frame Casing, Frame Core, Vault, Tank, Cell, Crucible, Arc Electrode and Cooling Fin; Gantry Controller, Head and Rail, Containment Coil, Field Magnet, Plasma Injector and Plasma Probe](img/blocks.png)
 
-Frameworks requires [Fieldframe](../fieldframe/index.md) 0.3.7 or newer, [Fundamentum](https://www.curseforge.com/projects/1765941) and [Metallurgy: Recast](../metallurgy/index.md). It works with [JEI](https://www.curseforge.com/projects/238222),
+Frameworks requires [Fieldframe](../fieldframe/index.md) 0.4.2 or newer, [Fundamentum](https://www.curseforge.com/projects/1765941) 2.3.0 or newer and [Metallurgy: Recast](../metallurgy/index.md). It works with [JEI](https://www.curseforge.com/projects/238222),
 [Jade](https://www.curseforge.com/projects/324717), [KubeJS](https://www.curseforge.com/projects/238086) when they are installed.
 
 Frameworks is data-driven. Frame sizes, power costs, alloy recipes and reactor values are datapack files; see the table further down.
 
-Frameworks 0.1.7 runs on NeoForge 26.3, 26.2, 26.1.2 and 1.21.1 and on Forge 1.20.1. See [Versions](../fieldframe/versions.md) and the [CurseForge project](https://www.curseforge.com/projects/1794653).
+Frameworks 0.1.8 runs on NeoForge 26.3, 26.2, 26.1.2 and 1.21.1 and on Forge 1.20.1. See [Versions](../fieldframe/versions.md) and the [CurseForge project](https://www.curseforge.com/projects/1794653).
 
 ## The Grand Frame
 
