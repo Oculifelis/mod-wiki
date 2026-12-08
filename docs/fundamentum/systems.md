@@ -2,6 +2,23 @@
 
 These systems are available in Fundamentum 2.1.0. They let a pack or an addon supply the content while the library handles the shared behavior.
 
+## Off until turned on (2.6.0)
+
+On its own Fundamentum changes nothing in the game. Systems that touch vanilla or other mods stay off until the config or a mod turns them on.
+
+- Unify
+- The vanilla elements pack and vanilla soul fire
+- The raised health cap
+- 3D arrows
+- Descriptions on other mods' items
+- Default hotkeys
+- The cosmetic armour button
+- The bestiary recipe
+- The weapon enchantments
+- The accessory slots
+
+The switches are in <code>config/fundamentum/fundamentum/systems.json5</code>. Unify has its own <code>unify.json5</code>.
+
 ## Added in 2.5.0
 
 | System | What a pack or addon can do |
