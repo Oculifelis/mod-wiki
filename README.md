@@ -1,6 +1,6 @@
 # Oculifelis's mod wiki
 
-One site for all of Oculifelis's Minecraft mods: Fundamentum and Ostentum so far. Built with MkDocs Material.
+Player guides, installation requirements and datapack references for Oculifelis's Minecraft mods. Built with MkDocs Material.
 
     pip install -r requirements.txt
     mkdocs serve          # live preview at http://127.0.0.1:8000

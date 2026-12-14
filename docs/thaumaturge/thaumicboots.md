@@ -1,5 +1,7 @@
 # Thaumic Boots
 
+![Thaumic Boots logo](../assets/thaumicboots-logo.png){ width="128" align=right }
+
 Thaumic Boots is a Thaumaturge port of [Thaumic Boots](https://github.com/GTNewHorizons/ThaumicBoots) by Alastors. It adds 26 pairs of boots that run faster, jump higher, step up blocks and cancel falls.
 
 **Requires [Thaumaturge](https://www.curseforge.com/projects/1628024) 1.1.0 or newer.**
@@ -7,6 +9,8 @@ Thaumic Boots is a Thaumaturge port of [Thaumic Boots](https://github.com/GTNewH
 | Minecraft | Loader | Documented build |
 |---|---|---|
 | 26.1.2 | NeoForge 26.1.2.71 or newer | 0.1.3 |
+
+CurseForge listed no public files for this project on December 2, 2026. The table describes the documented build.
 
 [CurseForge project](https://www.curseforge.com/projects/1805255) · [Other Thaumaturge addons](index.md)
 
@@ -38,15 +42,12 @@ Ten pairs are new, each with one power.
 - The config modules are gone. Recipes and research switch on when the other mod is present.
 - Ring items and stubs that the original never registered are cut.
 
-<details>
-<summary>Optional mods and limits</summary>
+??? note "Optional mods and limits"
 
-Electro Magic Contraptions, Tainted Magic and Thaumic Exploration add input boots for the upgrade recipes. Most of the new boots need another mod for their recipe, such as Fieldframe Arcana, Flora Ferox, Witching Gadgets, Forbidden Magic or Occultism. The Grim Stomp and Lustral boots need Thaumaturge only.
+    [Electro Magic Contraptions](electromagiccontraptions.md), [Tainted Thaumaturgy](taintedmagic.md) and [Thaumaturgic Exploration](thaumicexploration.md) add input boots for the upgrade recipes. Most of the new boots need another mod for their recipe, such as [Fieldframe Arcana](../fieldframe-arcana/index.md), [Flora Ferox](../floraferox/index.md), Witching Gadgets, Forbidden Magic or Occultism. The Grim Stomp and Lustral boots need Thaumaturge only.
 
 ## Credits and licence
 
 Made by Oculifelis. Original Thaumic Boots by Alastors. Thaumaturge by Leclowndu93150 and contributors. Some textures are based on Thaumaturge's art by Leclowndu93150.
 
 The licence is MIT.
-
-</details>

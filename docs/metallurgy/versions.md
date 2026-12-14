@@ -1,6 +1,18 @@
 # Versions
 
-Metallurgy: Recast **1.4.8**
+| Minecraft | Loader | Public build |
+|---|---|---|
+| 26.3 | NeoForge 26.3.0.76+ | [1.4.13](https://www.curseforge.com/minecraft/mc-mods/metallurgy-recast/files/9943142) |
+| 26.2 | NeoForge 26.2.0.57+ | [1.4.13](https://www.curseforge.com/minecraft/mc-mods/metallurgy-recast/files/9943139) |
+| 26.1.2 | NeoForge 26.1.2.71+ | [1.4.13](https://www.curseforge.com/minecraft/mc-mods/metallurgy-recast/files/9943164) |
+| 1.21.1 | NeoForge 21.1.262+ | [1.4.13](https://www.curseforge.com/minecraft/mc-mods/metallurgy-recast/files/9943161) |
+| 1.20.1 | Forge `[47.4.10,48)` | [1.4.13](https://www.curseforge.com/minecraft/mc-mods/metallurgy-recast/files/9943143) |
+
+## Changes in 1.4.13
+
+Sixteen deep Overworld metals have deepslate ores. Large veins can contain a mix of metals, and every metal has an armour trim material. Enchantments work again on tools, weapons, shields and armour on 1.21.1 and 26.x.
+
+## Changes in 1.4.8
 
 - Metallurgy loads on any stable NeoForge build for its game version. Before, 1.21.1 asked for one exact build and 26.1.2 for a recent one.
 

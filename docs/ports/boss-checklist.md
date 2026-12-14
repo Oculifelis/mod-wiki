@@ -16,6 +16,8 @@ alone. Installed on the server too, it marks bosses as defeated by itself.
 | 26.2 | NeoForge 26.2.0.90 or newer | 5.3.1+neoforge-26.2 |
 | 26.3 | NeoForge 26.3.0.101 or newer | 5.3.1+neoforge-26.3 |
 
+CurseForge listed no public files for this project on December 2, 2026. The table describes the documented build.
+
 [CurseForge project](https://www.curseforge.com/projects/1807839)
 
 ## For pack makers

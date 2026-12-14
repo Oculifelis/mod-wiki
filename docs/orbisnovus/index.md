@@ -18,7 +18,7 @@ There's also **[Orbis Novus Lite](lite.md)**, six terrain world types as a plain
 
 ## Versions
 
-These pages cover Terrain 1.1.0 and Dungeons 1.1.1 on the targets below. Dungeons 1.1.1 also has a Forge 1.20.1 version. [Terrain on CurseForge](https://www.curseforge.com/projects/1786843) and [Dungeons on CurseForge](https://www.curseforge.com/projects/1786849).
+Terrain 1.1.0 and Dungeons 1.2.2 are available on the four NeoForge targets below. Dungeons also runs on Forge 1.20.1. [Terrain downloads](https://www.curseforge.com/projects/1786843/files) · [Dungeons downloads](https://www.curseforge.com/projects/1786849/files)
 
 | Minecraft | Loader |
 |---|---|

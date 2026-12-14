@@ -21,16 +21,18 @@ datapack can give any weapon a different Better Combat preset. Damage, speed and
 | One Spartan Weaponry port | client and server |
 | Spartan Weaponry: Ice and Fire ([1.21.1](https://www.curseforge.com/projects/1610003), [1.20.1](https://www.curseforge.com/projects/606315)) | optional, for its weapons |
 
-| Minecraft | Loader | Latest built |
-|---|---|---|
-| 26.3 | NeoForge, Fabric | 0.3.0 |
-| 26.2 | NeoForge, Fabric | 0.3.0 |
-| 26.1 | NeoForge, Fabric | 0.3.0 |
-| 1.21.11 | NeoForge, Fabric | 0.3.0 |
-| 1.21.1 | NeoForge, Fabric | 0.3.0 |
-| 1.20.1 | Forge | 0.3.0 |
+| Minecraft | Loader | Public build | Required mods |
+|---|---|---|---|
+| 26.3 | NeoForge | [0.3.1](https://www.curseforge.com/minecraft/mc-mods/spartan-x-better-combat/files/9879007) | Better Combat |
+| 26.3 | Fabric | [0.3.1](https://www.curseforge.com/minecraft/mc-mods/spartan-x-better-combat/files/9879007) | Better Combat |
+| 26.2 | NeoForge | [0.3.1](https://www.curseforge.com/minecraft/mc-mods/spartan-x-better-combat/files/9879006) | Better Combat |
+| 26.2 | Fabric | [0.3.1](https://www.curseforge.com/minecraft/mc-mods/spartan-x-better-combat/files/9879006) | Better Combat |
+| 26.1 | NeoForge | [0.3.0](https://www.curseforge.com/minecraft/mc-mods/spartan-x-better-combat/files/9663977) | Better Combat |
+| 1.21.11 | NeoForge | [0.3.0](https://www.curseforge.com/minecraft/mc-mods/spartan-x-better-combat/files/9663978) | Better Combat |
+| 1.21.1 | NeoForge | [0.3.0](https://www.curseforge.com/minecraft/mc-mods/spartan-x-better-combat/files/9663980) | Better Combat |
+| 1.20.1 | Forge | [0.3.0](https://www.curseforge.com/minecraft/mc-mods/spartan-x-better-combat/files/9663979) | Better Combat |
 
-One file runs on both NeoForge and Fabric for each version from 1.21.1 up.
+The loader column follows the CurseForge file tags. From Minecraft 1.21.1 onward, the same package runs on both NeoForge and Fabric.
 
 The licence is MIT. [On CurseForge](https://www.curseforge.com/projects/1786749).
 

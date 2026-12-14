@@ -1,14 +1,14 @@
 # Versions
 
-These pages document the **1.37.0** builds, released on CurseForge on November 20. The [CurseForge files page](https://www.curseforge.com/projects/1765941/files) has the downloads.
+Fundamentum 2.1.0 is available for the five targets below. The [CurseForge files page](https://www.curseforge.com/projects/1765941/files) has the downloads.
 
-| Minecraft | Loader | Documented build |
-|---|---|---|
-| 26.1.2 | NeoForge | 1.37.0 |
-| 26.2 | NeoForge | 1.37.0 |
-| 26.3 | NeoForge | 1.37.0 |
-| 1.21.1 | NeoForge | 1.37.0 |
-| 1.20.1 | Forge | 1.37.0 |
+| Minecraft | Loader | Public build | Required mods |
+|---|---|---|---|
+| 26.3 | NeoForge 26.3.0.76+ | [2.1.0](https://www.curseforge.com/minecraft/mc-mods/fundamentum/files/9841824) | Curios 17.0.0+ |
+| 26.2 | NeoForge 26.2.0.57+ | [2.1.0](https://www.curseforge.com/minecraft/mc-mods/fundamentum/files/9841828) | Curios 16.0.0+ |
+| 26.1.2 | NeoForge 26.1.2.71+ | [2.1.0](https://www.curseforge.com/minecraft/mc-mods/fundamentum/files/9841813) | Curios 15.0.0+ |
+| 1.21.1 | NeoForge 21.1.259+ | [2.1.0](https://www.curseforge.com/minecraft/mc-mods/fundamentum/files/9841820) | Curios 9.0.0+ |
+| 1.20.1 | Forge 47+ | [2.1.0](https://www.curseforge.com/minecraft/mc-mods/fundamentum/files/9841818) | Curios 5.0.0+ |
 
 Curios is required. JEI and REI recipe-viewer support is available on 26.x; EMI support is on the older two targets. All three viewers remain optional.
 

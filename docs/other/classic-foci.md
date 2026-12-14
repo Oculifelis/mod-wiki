@@ -1,8 +1,10 @@
 # Classic Foci
 
+![Classic Foci logo](../assets/classic-foci-logo.png){ width="128" align=right }
+
 Three ready-made Thaumaturge foci bring back the Portable Hole, Excavation and Equal Trade from Thaumcraft 4. Research them in Auromancy and craft them at the arcane workbench from a focus already holding the matching spell part.
 
-**Requires** [Thaumaturge](https://www.curseforge.com/projects/1628024) 1.1.0 or newer. Version **0.1.1** is published for NeoForge 26.1.2 and 1.21.1. [Public downloads](https://www.curseforge.com/projects/1796720)
+**Requires** [Thaumaturge](https://www.curseforge.com/projects/1628024) 1.1.0 or newer. Version **0.1.1** was uploaded for NeoForge 26.1.2 and 1.21.1. CurseForge listed no public files on December 2, 2026. [Project page](https://www.curseforge.com/projects/1796720)
 
 | Focus | What it does |
 |---|---|

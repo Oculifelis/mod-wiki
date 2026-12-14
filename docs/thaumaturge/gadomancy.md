@@ -1,12 +1,14 @@
 # Gadomancy Awakened
 
+![Gadomancy Awakened logo](../assets/gadomancy-logo.png){ width="128" align=right }
+
 Gadomancy Awakened is a Thaumaturge port of [Gadomancy](https://www.curseforge.com/projects/237271) by makeo and HellFirePvP. It adds Silverwood golems, the Essentia Compressor, Aura Pylons and node tools.
 
 **Requires [Thaumaturge](https://www.curseforge.com/projects/1628024) 1.1.0 or newer and [Curios](https://www.curseforge.com/projects/309927) 15 or newer.**
 
-| Minecraft | Loader | Documented build |
-|---|---|---|
-| 26.1.2 | NeoForge 26.1.2.122 or newer | 0.8.0 |
+| Minecraft | Loader | Public build | Required mods |
+|---|---|---|---|
+| 26.1.2 | NeoForge 26.1.2.122+ | [0.8.0](https://www.curseforge.com/minecraft/mc-mods/gadomancy-thaumaturge-port/files/9613379) | Curios 15+, Thaumaturge 1.1.0+ |
 
 [CurseForge project](https://www.curseforge.com/projects/1802946) · [Other Thaumaturge addons](index.md)
 
@@ -25,10 +27,9 @@ The research tab has 28 entries. Silverwood golems, a Tooled Breaking seal, gole
 - The Book of Knowledge gives theory knowledge.
 - Hooks for mods with no 26.1 version are cut.
 
-<details>
-<summary>Optional mods and limits</summary>
+??? note "Optional mods and limits"
 
-[JEI](https://www.curseforge.com/projects/238222) adds an Aura Pylon category and info pages. An optional built-in data pack adds Ancient Stones.
+    [JEI](https://www.curseforge.com/projects/238222) adds an Aura Pylon category and info pages. An optional built-in data pack adds Ancient Stones.
 
 ## Credits and licence
 

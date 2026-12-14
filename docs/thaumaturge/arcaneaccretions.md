@@ -1,5 +1,7 @@
 # Arcane Accretions
 
+![Arcane Accretions logo](../assets/arcaneaccretions-logo.png){ width="128" align=right }
+
 Arcane Accretions is a Thaumaturge port of [Thaumic Additions: Reconstructed](https://www.curseforge.com/projects/232564) by Zeitheron. It adds nine aspects, three new metals, big jars and void tools. It needs no HammerLib.
 
 **Requires [Thaumaturge](https://www.curseforge.com/projects/1628024) 1.1.0 or newer.**
@@ -7,6 +9,8 @@ Arcane Accretions is a Thaumaturge port of [Thaumic Additions: Reconstructed](ht
 | Minecraft | Loader | Documented build |
 |---|---|---|
 | 26.1.2 | NeoForge 26.1.2.122 or newer | 1.0.3 |
+
+CurseForge listed no public files for this project on December 2, 2026. The table describes the documented build.
 
 [CurseForge project](https://www.curseforge.com/projects/1805223) · [Other Thaumaturge addons](index.md)
 

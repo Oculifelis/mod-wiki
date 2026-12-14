@@ -1,5 +1,7 @@
 # Arcane Locomotion
 
+![Arcane Locomotion logo](../assets/arcanelocomotion-logo.png){ width="128" align=right }
+
 Arcane Locomotion is a Thaumaturge addon that adds magic crowbars, an essentia-fired steam locomotive, essentia freight carts and eldritch rails for Railcraft Reborn. It brings back the Thaumcraft module of old Railcraft with new code and textures.
 
 **Requires [Thaumaturge](https://www.curseforge.com/projects/1628024) 1.1.0 or newer, [Railcraft Reborn](https://www.curseforge.com/projects/901491) 1.4.5 or newer (1.2.10 on 1.21.1) and [Fundamentum](https://www.curseforge.com/projects/1765941) 2.0.0 or newer.**

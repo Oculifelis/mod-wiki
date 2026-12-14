@@ -9,11 +9,12 @@ seconds, with one lightning bolt.
 **Requires** [Fundamentum](../fundamentum/index.md) and [Curios](https://www.curseforge.com/projects/309927).
 [JEI](https://www.curseforge.com/projects/238222) and [Jade](https://www.curseforge.com/projects/324717) are optional.
 
-| Minecraft | Loader | Tempestas | Fundamentum |
+| Minecraft | Loader | Documented build | Required mods |
 |---|---|---|---|
-| 26.1.2 | NeoForge | 0.2.0 | 2.0.0 or newer |
+| 26.1.2 | NeoForge | 0.3.0 | Fundamentum 2.0.0+, Curios 15.0.0+ |
+| 26.2 | NeoForge | 0.3.0 | Fundamentum 2.0.0+, Curios 15.0.0+ |
 
-This guide covers the built **0.2.0** jar. It is not released yet.
+Build 0.3.0 was uploaded for the targets above. The public file list was empty on December 2, 2026. With Thaumaturge installed, captured skies, salts and charms carry aspects. [November 24 update](../weekly/2026-11-24.md).
 
 There are 24 kinds of weather to catch. Rain, snow, thunder and a clear day are easy. The rest need a certain place
 or time, like rain in a jungle, thunder over the ocean, a clear night above height 110 or the night of a full moon.

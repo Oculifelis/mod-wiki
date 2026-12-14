@@ -1,6 +1,35 @@
 # Shared systems
 
-These systems are in the documented Fundamentum 1.36.0 builds. They let a pack or an addon supply the content while the library handles the shared behavior.
+These systems are available in Fundamentum 2.1.0. They let a pack or an addon supply the content while the library handles the shared behavior.
+
+## Off until turned on (2.6.0)
+
+On its own Fundamentum changes nothing in the game. Systems that touch vanilla or other mods stay off until the config or a mod turns them on.
+
+- Unify
+- The vanilla elements pack and vanilla soul fire
+- The raised health cap
+- 3D arrows
+- Descriptions on other mods' items
+- Default hotkeys
+- The cosmetic armour button
+- The bestiary recipe
+- The weapon enchantments
+- The accessory slots
+
+The switches are in <code>config/fundamentum/fundamentum/systems.json5</code>. Unify has its own <code>unify.json5</code>.
+
+## Added in 2.5.0
+
+| System | What a pack or addon can do |
+|---|---|
+| Hiring | Offer faction mobs for hire, with contracts, upkeep costs and loyalty, under <code>data/&lt;namespace&gt;/fundamentum/hire/</code>. Players get an offers screen and an order wheel on J. |
+| Parties | Players form a group with <code>/party</code>. A tracker lists the members under the stat list. |
+| Event rules | Give an effect when a matching event happens, with cooldowns, under <code>data/&lt;namespace&gt;/fundamentum/event_rules/</code>. |
+| Conditional tags | Put items or mobs in a tag only while conditions hold, including dimension and time. |
+| Mod gates | Add <code>needs_mods</code> or <code>unless_mods</code> to any Fundamentum data file. |
+| Flail parts | Give each link and the head of a flail its own model and chain behavior with a <code>parts</code> block. |
+| Hooks from other mods | <code>Hooks.fire(player, defId)</code> fires a hook from outside the hook slot. |
 
 ## Stats and survival
 

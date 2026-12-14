@@ -44,8 +44,14 @@ The settings are saved with the world.
 | ![Verdigris Reach](img/shots/terrain-verdigris_reach.jpg){ width="200" } | **Verdigris Reach**{ #verdigris-reach } | A teal fungal alien world under needle spires. | `orbisnovus_terrain:verdigris_reach` |
 | ![Grey Silence](img/shots/terrain-grey_silence.jpg){ width="200" } | **Grey Silence**{ #grey-silence } | A dead grey moon covered in craters. | `orbisnovus_terrain:grey_silence` |
 | ![Painted Stillness](img/shots/terrain-painted_stillness.jpg){ width="200" } | **Painted Stillness**{ #painted-stillness } | Flat pastel-banded columns, like a sculpture field. | `orbisnovus_terrain:painted_stillness` |
+| ![Folded World preset icon](img/style-folded_world.png){ width="128" } | **Folded World**{ #folded-world } | Cliffs expose coloured rock layers folded into S-curves. | `orbisnovus_terrain:folded_world` |
+| ![Tidal Continents preset icon](img/style-tidal_continents.png){ width="128" } | **Tidal Continents**{ #tidal-continents } | Continents joined by tide flats that flood and drain once an in-game hour. | `orbisnovus_terrain:tidal_continents` |
+| ![Shattered Plates preset icon](img/style-shattered_plates.png){ width="128" } | **Shattered Plates**{ #shattered-plates } | Flat slabs of land, each tilted its own way, with lava in the cracks. | `orbisnovus_terrain:shattered_plates` |
+| ![Sinkhole Karst preset icon](img/style-sinkhole_karst.png){ width="128" } | **Sinkhole Karst**{ #sinkhole-karst } | Flat land full of huge round sinkholes, 50-200 blocks deep, with jungle or lush caves at the bottom. | `orbisnovus_terrain:sinkhole_karst` |
+| ![Ribbon Rivers preset icon](img/style-ribbon_rivers.png){ width="128" } | **Ribbon Rivers**{ #ribbon-rivers } | Rivers raised 30-80 blocks on stone walls and arches across the lowland. | `orbisnovus_terrain:ribbon_rivers` |
+| ![The Bowl preset icon](img/style-the_bowl.png){ width="128" } | **The Bowl**{ #the-bowl } | Spawn in the flat centre of a giant bowl. Land rises towards the horizon in every direction. | `orbisnovus_terrain:the_bowl` |
 | ![Patchwork Earth](img/shots/terrain-patchwork_earth.jpg){ width="200" } | **Patchwork Earth**{ #patchwork-earth } | Rolling hills, alpine peaks, mesa steps and island seas, region by region. The default. | `orbisnovus_terrain:patchwork_earth` or `orbisnovus_terrain:orbis_novus` |
-| ![Custom Mix](img/shots/terrain-custom_mix.jpg){ width="200" } | **Custom Mix** | Any of the nine styles above (but [Patchwork Earth](#patchwork-earth)) region by region, weighed on the Mix page. The [Custom Mix](#custom-mix) section below has more. | `orbisnovus_terrain:custom_mix` |
+| ![Custom Mix](img/shots/terrain-custom_mix.jpg){ width="200" } | **Custom Mix** | Any of the fifteen individual styles above region by region, weighed on the Mix page. The [Custom Mix](#custom-mix) section below has more. | `orbisnovus_terrain:custom_mix` |
 
 ![Patchwork Earth from above, 256 blocks across](img/terrain_patchwork_earth_map.jpg)
 

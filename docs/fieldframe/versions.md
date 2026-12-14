@@ -25,6 +25,10 @@ Adds Railcraft Reborn support on 1.20.1, 1.21.1 and 26.1.2. The Crusher runs Rai
 Heater runs its blast furnace recipes. A datapack table picks which other mods' machine recipes Fieldframe modules also
 run. Needs Fundamentum 2.3.0 or newer.
 
+### Fieldframe 0.4.1
+
+Shift-click sends fuel to the correct generator lane. Generators show a burn bar, locked Workshop lanes have a label, and addons can put buttons and indicator lamps on module faces.
+
 ### Frameworks 0.1.7
 
 Adds builds for 26.2 and 26.3. Pattern Controllers run multiblock machines that a datapack or KubeJS script defines.
