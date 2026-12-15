@@ -38,7 +38,7 @@ A Thaumaturge villager with its own tower trades for the new materials. Cultist 
 - Golem cores are gone. Seals do their job.
 - Shards are vis crystals.
 - Original bugs are fixed, like rifts growing past their maximum size.
-- The Botania parts and the Witchery imp deal are cut.
+- The Botania parts are cut.
 
 ## Optional mods and limits
 
@@ -46,6 +46,6 @@ Witchery, Ars Magica Legacy, Neo Vitae, Gadomancy Awakened, Thaumic Horizons, Th
 
 ## Credits and licence
 
-Made by Oculifelis. Original Thaumic Concilium by Ilya3000 and BreadX22, released as CC0. Crimson Cult gear ported from New Crimson Revelations by IcarussOne, ACGaming, PessiMysterio, fakeginkgo and John_Carver, continuing Crimson Revelations by MobiusFlip. Thaumaturge by Leclowndu93150 and contributors. Some textures are based on Thaumaturge's art. Terra-Cast Gem textures are recoloured from Malcolm Riley's unused-textures, under CC BY 4.0.
+Made by Oculifelis. Original Thaumic Concilium by Ilya3000 and BreadX22, released as CC0. The Crimson Cult content follows New Crimson Revelations by IcarussOne, ACGaming, PessiMysterio, fakeginkgo and John_Carver, after Crimson Revelations by MobiusFlip. It is rebuilt in new code, and none of New Crimson Revelations' files are used. Thaumaturge by Leclowndu93150, with art by Atomizate and zozozrob. The Caster's Gauntlet textures are used with the permission of its author, Bocha9031. The Terra-Cast Gem, Crimson Cloth and Crimson Cult core sprites are recoloured from Malcolm Riley's [unused-textures](https://github.com/malcolmriley/unused-textures) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
-The licence is CC0-1.0, the same as the original.
+The code and Oculifelis's own art are under LGPL-3.0-or-later from 0.8.1.2. Earlier Thaumic Concilium versions were released under CC0 1.0. Parts from the original Thaumic Concilium stay CC0 1.0. Textures based on art from Thaumaturge, Minecraft or Caster's Gauntlet belong to their owners and are not covered by the LGPL. CREDITS.md in the jar lists every borrowed file and its licence.

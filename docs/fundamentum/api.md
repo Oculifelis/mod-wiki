@@ -43,6 +43,7 @@ Everything is under `com.fundamentum`. Register things while your mod is constru
 | `damage.SharedDamage` | shared damage types (`fundamentum:fire`, `soul_fire` ... `arcane`, `fundamentum:bullet`); `SharedDamage.source(level, HOLY, projectile, shooter)` |
 | `element.ElementAuras`, `ElementAffinities`, `ElementReactions`, `ElementRef` | auras on a creature, resolved affinities, the loaded reactions, parsing element strings |
 | `element.ElementEvents` | events on `NeoForge.EVENT_BUS`: `Reaction` (cancellable, change the damage), `Reacted` (after it fired), `Affinity` (add resistance from code), `AuraApply` (cancellable) |
+| `trait.Traits`, `Trait`, `Hit` | weapon traits: `Traits.active(stack)` lists an item's traits and tiers, `Traits.active(stack, id)` gives one, `Traits.effects(stack, type)` lists the effects of one type, and `Traits.holding(hit, type)` returns the effects of a type on a hit's weapon whose conditions hold. A mod registers its own effect type that does nothing and reads it on each hit. See [Weapon traits](datapack/traits.md) |
 | `sickness.Sickness` | `isBlocked` and `trigger` for items with their own use logic |
 | `trigger.Triggers` | left click as a trigger: implement `Triggers.Handler` (`press`, `hold`, `release`, `interrupted`) or `Triggers.register(...)` |
 

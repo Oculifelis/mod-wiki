@@ -65,7 +65,7 @@ mob heads drop.
 
 ## The Weather Condenser
 
-![Ember Salt, Rime Salt, Dew Pearl, Storm Glass, the Barometer, Blocks of Ember and Rime Salt, and Dewstone](img/workshop.png)
+![Ember Salt, Rime Salt, Dew Pearl, Storm Glass, the Climate Gauge, Blocks of Ember and Rime Salt, and Dewstone](img/workshop.png)
 
 The Weather Condenser slowly makes an item from the air around it, one every minute.
 
@@ -74,7 +74,7 @@ The Weather Condenser slowly makes an item from the air around it, one every min
 - Dew Pearls in wet places like swamps and jungles.
 - Storm Glass during a thunderstorm under open sky, one every 30 seconds.
 
-The Barometer shows the temperature and humidity where the player stands and what a condenser would make there.
+The Climate Gauge shows the temperature and humidity where the player stands and what a condenser would make there.
 
 A salt block changes the air within 3 blocks of it. A Block of Ember Salt makes it hotter and drier. A Block of Rime
 Salt makes it colder. Dewstone makes it wetter. One block next to a condenser is enough to change what it makes, so a

@@ -6,7 +6,9 @@ Set a Twin Pearl into a Waystone. It keeps one half and gives you the other. Put
 
 | Picture | Item | What it does |
 |---|---|---|
+| ![Chorus Pearl](img/chorus_pearl.png){ .mc-icon } | Chorus Pearl | A Waystone burns one for every stack it sends. Two left on the ground together fuse into a Twin Pearl in about a minute. |
 | ![Twin Pearl](img/twin_pearl.png){ .mc-icon } | Twin Pearl | Links a pair of Waystones. |
+| ![Half Pearl](img/half_pearl.png){ .mc-icon } | Half Pearl | The half the first Waystone gives back. Set it in a second Waystone to pair them. A broken stone drops one that points to its twin. |
 | ![Unfalling Feather](img/unfalling_feather.png){ .mc-icon } | Unfalling Feather | Carry it to drift downward. Sneak to drop at normal speed. |
 | ![Wandering Apple](img/wandering_apple.png){ .mc-icon } | Wandering Apple | Eat it to rise to the open sky. |
 
@@ -26,6 +28,12 @@ These changes happen when the right item travels along the right route. JEI also
 | End | Any | Feather | Unfalling Feather |
 | End | Overworld | Apple | Wandering Apple |
 | Any | Nether | Cyan Stained Glass | Warped Mosaic Glass |
+
+### To build with
+
+Nine Chorus Pearls make a Block of Chorus Pearl, and it crafts back into nine. A pearl ringed with iron nuggets makes a Pearl Lantern, and sneak-using one changes its cage. A pearl between two iron nuggets makes four Pearl Chains. Polished deepslate makes two Display Pedestals, which hold one item on show.
+
+Stone bricks shipped from the End arrive as Hollowstone, which has stairs, slabs and walls. Stained glass shipped to the Nether comes in four colors of Mosaic Glass (crimson, warped, soul and magma), and a stonecutter cuts Mosaic Glass into Rose Glass and Rose Glass into Lattice Glass, and back the other way.
 
 ## Nightfall
 

@@ -70,6 +70,8 @@ ServerEvents.recipes(event => {
 // (data/slowlight/kubejs/recipe_schema/ageing.json).
 ServerEvents.recipes(event => {
   event.recipes.slowlight.ageing('4x minecraft:bone_meal', 'minecraft:rotten_flesh', 2)
+  // The schema takes a condition too: these days count only in the rain.
+  event.recipes.slowlight.ageing('minecraft:mud', 'minecraft:dirt', 1).condition({ weather: 'rain' })
 })
 ```
 

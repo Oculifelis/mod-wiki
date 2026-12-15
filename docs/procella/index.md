@@ -1,5 +1,7 @@
 # Procella
 
+![Procella logo](../assets/procella_logo.png){ width="140" align=right }
+
 Procella swaps the world-wide weather for storm fronts that move across the Overworld. Rain falls only under a front,
 so it can pour on one village while the next one stays dry. A front shows on the horizon as a grey curtain of rain
 before it arrives, and cold biomes get auroras at night.
@@ -74,4 +76,4 @@ Front types and aurora palettes are datapack JSON, so packs can add new storms a
 | `data/<namespace>/procella/aurora_palettes/` | Each aurora's colours, curtain speed, height and how much it glows on dark nights. |
 | `data/<namespace>/procella/item_tuning/barometer.json` | The pressure where the Barometer warns of a storm. |
 
-Procella is All Rights Reserved.
+Procella is licensed under LGPL-3.0.

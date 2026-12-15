@@ -1,16 +1,24 @@
 # Versions
 
-These pages document the **1.37.0** builds, released on CurseForge on November 20. The [CurseForge files page](https://www.curseforge.com/projects/1765941/files) has the downloads.
+These pages document the **2.2.1** builds. The [CurseForge files page](https://www.curseforge.com/projects/1765941/files) has the downloads.
 
 | Minecraft | Loader | Documented build |
 |---|---|---|
-| 26.1.2 | NeoForge | 1.37.0 |
-| 26.2 | NeoForge | 1.37.0 |
-| 26.3 | NeoForge | 1.37.0 |
-| 1.21.1 | NeoForge | 1.37.0 |
-| 1.20.1 | Forge | 1.37.0 |
+| 26.1.2 | NeoForge | 2.2.1 |
+| 26.2 | NeoForge | 2.2.1 |
+| 26.3 | NeoForge | 2.2.1 |
+| 1.21.1 | NeoForge | 2.2.1 |
+| 1.20.1 | Forge | 2.2.1 |
 
 Curios is required. JEI and REI recipe-viewer support is available on 26.x; EMI support is on the older two targets. All three viewers remain optional.
+
+## In 2.2.1
+
+- [Weapon traits](datapack/traits.md): datapacks give weapons effects such as Reach, Backstab and Bleed, tier by tier.
+- Prismatic is a shared damage type and element.
+- Factions can have parents and conditions.
+- Guide themes have a colour scheme picker and a light and dark switch.
+- Fixed a crash when a faction check called itself.
 
 ## In 1.37.0
 

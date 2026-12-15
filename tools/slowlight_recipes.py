@@ -60,8 +60,9 @@ def name(names, ident):
     for kind in ("item", "block"):
         if "%s.%s.%s" % (kind, ns, path) in names:
             n = names["%s.%s.%s" % (kind, ns, path)]
-            if path.startswith("music_disc_"):  # every disc is "Music Disc"; the song is in .desc
-                n = names.get("item.%s.%s.desc" % (ns, path), path).split(" - ")[-1] + " (disc)"
+            if path.startswith("music_disc_"):  # every disc is "Music Disc"; the song is in jukebox_song (1.21+) or .desc
+                song = names.get("jukebox_song.%s.%s" % (ns, path[len("music_disc_"):])) or names.get("item.%s.%s.desc" % (ns, path), path)
+                n = song.split(" - ")[-1] + " (disc)"
             if path.endswith("_smithing_template"):
                 n = "Patience Armor Trim"
             return n
@@ -80,7 +81,12 @@ def icon(ident, alt):
     png = os.path.join(mc, path + ".png")
     if not os.path.exists(png):
         ref = "minecraft:item/" + path
-        im = mr.render(ref, SIZE // 32) if not mr.model(ref)["elements"] else wi.face(RES + "/assets", "minecraft", path, ref)
+        try:
+            im = mr.render(ref, SIZE // 32) if not mr.model(ref)["elements"] else wi.face(RES + "/assets", "minecraft", path, ref)
+        except Exception:  # entity-rendered items (skulls) have no flat picture
+            im = None
+        if im is None:
+            return ""
         if im.size != (SIZE, SIZE):
             im = im.resize((SIZE, SIZE), Image.NEAREST)
         im.save(png, optimize=True)

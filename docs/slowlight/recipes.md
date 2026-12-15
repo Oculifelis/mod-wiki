@@ -44,9 +44,9 @@ the days it has. A recipe with a dimension exists only there, and there it wins 
 | ![Cobblestone](img/mc/cobblestone.png){ .mc-icon .mc-inline } Cobblestone | ![Mossy Cobblestone](img/mc/mossy_cobblestone.png){ .mc-icon .mc-inline } Mossy Cobblestone | 4 | 12 |  |
 | ![Stone Bricks](img/mc/stone_bricks.png){ .mc-icon .mc-inline } Stone Bricks | ![Mossy Stone Bricks](img/mc/mossy_stone_bricks.png){ .mc-icon .mc-inline } Mossy Stone Bricks | 4 | 12 |  |
 | ![Dirt](img/mc/dirt.png){ .mc-icon .mc-inline } Dirt | ![Mud](img/mc/mud.png){ .mc-icon .mc-inline } Mud | 1 | 3 | rain |
-| ![far (disc)](img/mc/music_disc_far.png){ .mc-icon .mc-inline } far (disc) | ![music_disc_a_week_in (disc)](img/music_disc_a_week_in.png){ .mc-icon .mc-inline } music_disc_a_week_in (disc) | 7 | 21 |  |
-| ![stal (disc)](img/mc/music_disc_stal.png){ .mc-icon .mc-inline } stal (disc) | ![music_disc_lantern_hours (disc)](img/music_disc_lantern_hours.png){ .mc-icon .mc-inline } music_disc_lantern_hours (disc) | 5 | 15 |  |
-| ![mellohi (disc)](img/mc/music_disc_mellohi.png){ .mc-icon .mc-inline } mellohi (disc) | ![music_disc_patient_light (disc)](img/music_disc_patient_light.png){ .mc-icon .mc-inline } music_disc_patient_light (disc) | 4 | 12 |  |
+| ![far (disc)](img/mc/music_disc_far.png){ .mc-icon .mc-inline } far (disc) | ![A Week In (disc)](img/music_disc_a_week_in.png){ .mc-icon .mc-inline } A Week In (disc) | 7 | 21 |  |
+| ![stal (disc)](img/mc/music_disc_stal.png){ .mc-icon .mc-inline } stal (disc) | ![Lantern Hours (disc)](img/music_disc_lantern_hours.png){ .mc-icon .mc-inline } Lantern Hours (disc) | 5 | 15 |  |
+| ![mellohi (disc)](img/mc/music_disc_mellohi.png){ .mc-icon .mc-inline } mellohi (disc) | ![Patient Light (disc)](img/music_disc_patient_light.png){ .mc-icon .mc-inline } Patient Light (disc) | 4 | 12 |  |
 | ![Weathered Copper](img/mc/weathered_copper.png){ .mc-icon .mc-inline } Weathered Copper | ![Oxidized Copper](img/mc/oxidized_copper.png){ .mc-icon .mc-inline } Oxidized Copper | 3 | 9 |  |
 | ![Sugar Cane](img/mc/sugar_cane.png){ .mc-icon .mc-inline } Sugar Cane | ![Paper](img/mc/paper.png){ .mc-icon .mc-inline } Paper | 2 | 6 | open sky, clear weather, by day |
 | ![Slowlight Shard](img/slowlight_shard.png){ .mc-icon .mc-inline } Slowlight Shard | ![Patience Armor Trim](img/patience_armor_trim_smithing_template.png){ .mc-icon .mc-inline } Patience Armor Trim | 14 | 42 |  |

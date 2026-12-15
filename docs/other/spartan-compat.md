@@ -82,6 +82,7 @@ Any of them can be left out.
 | [Legendary Monsters](https://www.curseforge.com/projects/944035) (1.21.1 only) | Enderitium |
 | [Iron's Spells 'n Spellbooks](https://www.curseforge.com/projects/855414) (1.21.1 only) | Arcane, Mithril, Pyrium |
 | Auroral (1.21.1 only) | Shimmersteel |
+| [Ice and Fire](https://www.curseforge.com/minecraft/mc-mods/ice-and-fire-dragons) (26.1.2 and 26.2) | Dragon Bone, Flamed Dragon Bone, Iced Dragon Bone, Shocked Dragon Bone, Fire Dragonsteel, Ice Dragonsteel, Lightning Dragonsteel |
 | Elementus (1.20.1 only) | Anthektite, Diarkrite |
 
 ## For pack makers
@@ -156,6 +157,18 @@ Trait numbers can be changed with a datapack file in `data/<namespace>/spartan_c
     | `heat_sink_fire_seconds` (1.21.1 only) | 4 | 0 to 1,000,000 |
     | `echo_strike_fraction` (1.21.1 only) | 0.4 | 0 to 1 |
     | `void_edge_bonus` (1.21.1 only) | 0.5 | 0 to 1,000,000 |
+    | `dragonblood_flame_seconds` (26.1.2 and 26.2) | 5 | 0 to 1,000,000 |
+    | `dragonblood_frost_ticks` (26.1.2 and 26.2) | 100 | 0 to 1,000,000 |
+    | `dragonblood_frost_amplifier` (26.1.2 and 26.2) | 2 | 0 to 255 |
+    | `dragonsteel_frost_ticks` (26.1.2 and 26.2) | 300 | 0 to 1,000,000 |
+    | `dragonsteel_frost_amplifier` (26.1.2 and 26.2) | 2 | 0 to 255 |
+    | `thunderstrike_swing_fraction` (26.1.2 and 26.2) | 0.2 | 0 to 1 |
+    | `chain_lightning_range` (26.1.2 and 26.2) | 10 | 0 to 1,000,000 |
+    | `chain_lightning_targets` (26.1.2 and 26.2) | 10 | 0 to 1,000,000 |
+    | `chain_lightning_fraction` (26.1.2 and 26.2) | 0.5 | 0 to 1 |
+    | `ice_dragon_bane_bonus` (26.1.2 and 26.2) | 8 | 0 to 1,000,000 |
+    | `fire_dragon_bane_bonus` (26.1.2 and 26.2) | 8 | 0 to 1,000,000 |
+    | `dragon_bane_bonus` (26.1.2 and 26.2) | 4 | 0 to 1,000,000 |
 
 ## Credits and license
 

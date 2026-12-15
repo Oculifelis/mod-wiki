@@ -1,6 +1,6 @@
 # KubeJS
 
-**Fundamentum has no KubeJS support.** It adds no KubeJS bindings, events or recipe schemas.
+**Fundamentum has almost no KubeJS support.** The one binding is `Fundamentum.traitEffect(id, fn)`, which adds a [weapon trait](datapack/traits.md#scripts) effect type. It has no events or recipe schemas.
 
 You don't need them for most things:
 
